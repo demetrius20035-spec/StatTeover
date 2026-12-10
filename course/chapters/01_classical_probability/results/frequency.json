@@ -1,0 +1,108 @@
+{
+  "lemma_binomial_moments_exact": true,
+  "tails": {
+    "p": 0.5,
+    "eps": 0.05,
+    "reps": 100000,
+    "rows": [
+      {
+        "n": 10,
+        "exact": 0.7539062499999998,
+        "mc": 0.75303,
+        "chebyshev": 9.999999999999998,
+        "hoeffding": 1.902458849001428,
+        "cheb_holds": true,
+        "hoef_holds": true
+      },
+      {
+        "n": 30,
+        "exact": 0.584664711728692,
+        "mc": 0.58358,
+        "chebyshev": 3.333333333333333,
+        "hoeffding": 1.7214159528501156,
+        "cheb_holds": true,
+        "hoef_holds": true
+      },
+      {
+        "n": 100,
+        "exact": 0.368201617326696,
+        "mc": 0.36671,
+        "chebyshev": 0.9999999999999998,
+        "hoeffding": 1.2130613194252666,
+        "cheb_holds": true,
+        "hoef_holds": true
+      },
+      {
+        "n": 300,
+        "exact": 0.0939037009188195,
+        "mc": 0.09654,
+        "chebyshev": 0.33333333333333326,
+        "hoeffding": 0.4462603202968596,
+        "cheb_holds": true,
+        "hoef_holds": true
+      },
+      {
+        "n": 1000,
+        "exact": 0.0017305360849763194,
+        "mc": 0.00153,
+        "chebyshev": 0.09999999999999998,
+        "hoeffding": 0.013475893998170922,
+        "cheb_holds": true,
+        "hoef_holds": true
+      },
+      {
+        "n": 3000,
+        "exact": 4.672291338350242e-08,
+        "mc": 0.0,
+        "chebyshev": 0.033333333333333326,
+        "hoeffding": 6.118046410036493e-07,
+        "cheb_holds": true,
+        "hoef_holds": true
+      },
+      {
+        "n": 10000,
+        "exact": 1.5510640568245912e-23,
+        "mc": 0.0,
+        "chebyshev": 0.009999999999999998,
+        "hoeffding": 3.857499695927808e-22,
+        "cheb_holds": true,
+        "hoef_holds": true
+      }
+    ],
+    "cheb_holds_all": true,
+    "hoef_holds_all": true
+  },
+  "sample_size": {
+    "eps": 0.01,
+    "delta": 0.05,
+    "n_chebyshev": 50000,
+    "n_first": 9551,
+    "tail_at_n_first": 0.04945347660983619,
+    "tail_at_n_first_plus_1": 0.05066273809514414,
+    "n_all_after": 9701,
+    "tail_at_n_all_after": 0.04887061158266869,
+    "tail_at_n_all_after_minus_1": 0.050034851267743874,
+    "mc_at_n_all_after": 0.04858,
+    "n_normal_approx": 9604,
+    "ratio_cheb_to_exact": 5.154107823935677
+  },
+  "trajectories": {
+    "p": 0.3,
+    "ntraj": 200,
+    "len": 100000,
+    "final_mean": 0.30015695000000003,
+    "final_sd": 0.0015013997480743057,
+    "final_sd_theory": 0.0014491376746189437,
+    "share_outside_eps_at_end": 0.0,
+    "cheb_bound_at_end": 0.020999999999999998,
+    "max_abs_dev_at_end": 0.003910000000000025
+  },
+  "_env": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39",
+    "seed": 20261210
+  }
+}
