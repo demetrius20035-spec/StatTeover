@@ -1,0 +1,138 @@
+{
+  "classical": {
+    "label": "classical, two dice, |Ω|=36",
+    "violations": {
+      "normalization": 0,
+      "nonnegativity": 0,
+      "additivity_disjoint": 0,
+      "empty": 0,
+      "complement": 0,
+      "monotone": 0,
+      "difference": 0,
+      "addition_2": 0,
+      "incl_excl": 0,
+      "boole": 0,
+      "bonferroni_lower_S1_S2": 0,
+      "bonferroni_upper_S1_S2_S3": 0
+    },
+    "checked": {
+      "normalization": 1,
+      "nonnegativity": 5000,
+      "additivity_disjoint": 5000,
+      "empty": 1,
+      "complement": 5000,
+      "monotone": 5000,
+      "difference": 5000,
+      "addition_2": 5000,
+      "incl_excl": 5000,
+      "boole": 5000,
+      "bonferroni_lower_S1_S2": 5000,
+      "bonferroni_upper_S1_S2_S3": 4000
+    },
+    "incl_excl_by_n": {
+      "2": 1000,
+      "3": 1000,
+      "4": 1000,
+      "5": 1000,
+      "6": 1000
+    }
+  },
+  "axiomatic": {
+    "label": "random rational weights on |Ω|=36",
+    "violations": {
+      "normalization": 0,
+      "nonnegativity": 0,
+      "additivity_disjoint": 0,
+      "empty": 0,
+      "complement": 0,
+      "monotone": 0,
+      "difference": 0,
+      "addition_2": 0,
+      "incl_excl": 0,
+      "boole": 0,
+      "bonferroni_lower_S1_S2": 0,
+      "bonferroni_upper_S1_S2_S3": 0
+    },
+    "checked": {
+      "normalization": 1,
+      "nonnegativity": 5000,
+      "additivity_disjoint": 5000,
+      "empty": 1,
+      "complement": 5000,
+      "monotone": 5000,
+      "difference": 5000,
+      "addition_2": 5000,
+      "incl_excl": 5000,
+      "boole": 5000,
+      "bonferroni_lower_S1_S2": 5000,
+      "bonferroni_upper_S1_S2_S3": 4000
+    },
+    "incl_excl_by_n": {
+      "2": 1000,
+      "3": 1000,
+      "4": 1000,
+      "5": 1000,
+      "6": 1000
+    }
+  },
+  "total_violations": 0,
+  "total_checked": 98004,
+  "example_even_six": {
+    "P_A": {
+      "num": 1,
+      "den": 2,
+      "float": 0.5
+    },
+    "P_B": {
+      "num": 11,
+      "den": 36,
+      "float": 0.3055555555555556
+    },
+    "P_AB": {
+      "num": 5,
+      "den": 36,
+      "float": 0.1388888888888889
+    },
+    "P_AuB": {
+      "num": 2,
+      "den": 3,
+      "float": 0.6666666666666666
+    },
+    "P_AuB_formula": {
+      "num": 2,
+      "den": 3,
+      "float": 0.6666666666666666
+    },
+    "naive_sum": {
+      "num": 29,
+      "den": 36,
+      "float": 0.8055555555555556
+    }
+  },
+  "divisibility": {
+    "brute": 734,
+    "ie": 734,
+    "terms": {
+      "d2": 500,
+      "d3": 333,
+      "d5": 200,
+      "d6": 166,
+      "d10": 100,
+      "d15": 66,
+      "d30": 33
+    },
+    "P": {
+      "num": 367,
+      "den": 500,
+      "float": 0.734
+    }
+  },
+  "_env": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39",
+    "seed": 20261210
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "alpha": 0.05,
+  "reps": 100000,
+  "rho": 0.5,
+  "rows": [
+    {
+      "m": 1,
+      "exact_indep": 0.050000000000000044,
+      "boole": 0.05,
+      "bonf_lower": 0.05,
+      "mc_indep": {
+        "k": 4958,
+        "n": 100000,
+        "p_hat": 0.04958,
+        "p_true": 0.050000000000000044,
+        "ci_lo": 0.04824265545699916,
+        "ci_hi": 0.05094354557270285,
+        "covered": true,
+        "z": -0.6094000500924753,
+        "pvalue": 0.5470782077129825
+      },
+      "mc_dep_rho05": 0.04961,
+      "mc_indep_bonferroni": 0.04958,
+      "mc_dep_bonferroni": 0.04961,
+      "exact_indep_bonferroni": 0.050000000000000044
+    },
+    {
+      "m": 2,
+      "exact_indep": 0.09750000000000003,
+      "boole": 0.1,
+      "bonf_lower": 0.0975,
+      "mc_indep": {
+        "k": 9791,
+        "n": 100000,
+        "p_hat": 0.09791,
+        "p_true": 0.09750000000000003,
+        "ci_lo": 0.09607469301170755,
+        "ci_hi": 0.09976866581364699,
+        "covered": true,
+        "z": 0.4370769900044934,
+        "pvalue": 0.6620539935807831
+      },
+      "mc_dep_rho05": 0.0902,
+      "mc_indep_bonferroni": 0.04985,
+      "mc_dep_bonferroni": 0.04628,
+      "exact_indep_bonferroni": 0.04937500000000006
+    },
+    {
+      "m": 5,
+      "exact_indep": 0.22621906250000023,
+      "boole": 0.25,
+      "bonf_lower": 0.225,
+      "mc_indep": {
+        "k": 22657,
+        "n": 100000,
+        "p_hat": 0.22657,
+        "p_true": 0.22621906250000023,
+        "ci_lo": 0.223978421779027,
+        "ci_hi": 0.22917744623640685,
+        "covered": true,
+        "z": 0.26525047213256614,
+        "pvalue": 0.7913623758281172
+      },
+      "mc_dep_rho05": 0.1812,
+      "mc_indep_bonferroni": 0.04827,
+      "mc_dep_bonferroni": 0.04074,
+      "exact_indep_bonferroni": 0.04900995010000009
+    },
+    {
+      "m": 10,
+      "exact_indep": 0.4012630607616213,
+      "boole": 0.5,
+      "bonf_lower": 0.38749999999999996,
+      "mc_indep": {
+        "k": 40159,
+        "n": 100000,
+        "p_hat": 0.40159,
+        "p_true": 0.4012630607616213,
+        "ci_lo": 0.3985495324944434,
+        "ci_hi": 0.40463617642776323,
+        "covered": true,
+        "z": 0.21092809452577868,
+        "pvalue": 0.8339200534119792
+      },
+      "mc_dep_rho05": 0.28596,
+      "mc_indep_bonferroni": 0.04868,
+      "mc_dep_bonferroni": 0.03864,
+      "exact_indep_bonferroni": 0.048889869534228136
+    },
+    {
+      "m": 20,
+      "exact_indep": 0.6415140775914581,
+      "boole": 1.0,
+      "bonf_lower": 0.5249999999999999,
+      "mc_indep": {
+        "k": 64150,
+        "n": 100000,
+        "p_hat": 0.6415,
+        "p_true": 0.6415140775914581,
+        "ci_lo": 0.63851864114564,
+        "ci_hi": 0.6444731498150913,
+        "covered": true,
+        "z": -0.009283018352748027,
+        "pvalue": 0.9921080752343479
+      },
+      "mc_dep_rho05": 0.4174,
+      "mc_indep_bonferroni": 0.04853,
+      "mc_dep_bonferroni": 0.03462,
+      "exact_indep_bonferroni": 0.04883012474683324
+    },
+    {
+      "m": 50,
+      "exact_indep": 0.9230550247232868,
+      "boole": 2.5,
+      "bonf_lower": -0.5625000000000004,
+      "mc_indep": {
+        "k": 92346,
+        "n": 100000,
+        "p_hat": 0.92346,
+        "p_true": 0.9230550247232868,
+        "ci_lo": 0.9217948995195856,
+        "ci_hi": 0.9251004898218692,
+        "covered": true,
+        "z": 0.4805345109691184,
+        "pvalue": 0.6350509979527419
+      },
+      "mc_dep_rho05": 0.62375,
+      "mc_indep_bonferroni": 0.04863,
+      "mc_dep_bonferroni": 0.03126,
+      "exact_indep_bonferroni": 0.04879437180296864
+    },
+    {
+      "m": 100,
+      "exact_indep": 0.994079470779666,
+      "boole": 5.0,
+      "bonf_lower": -7.375000000000002,
+      "mc_indep": {
+        "k": 99420,
+        "n": 100000,
+        "p_hat": 0.9942,
+        "p_true": 0.994079470779666,
+        "ci_lo": 0.9937097215991377,
+        "ci_hi": 0.9946612705783543,
+        "covered": true,
+        "z": 0.4968228139341625,
+        "pvalue": 0.6354762469406744
+      },
+      "mc_dep_rho05": 0.7766,
+      "mc_indep_bonferroni": 0.04821,
+      "mc_dep_bonferroni": 0.02792,
+      "exact_indep_bonferroni": 0.04878246975766576
+    }
+  ],
+  "boole_holds_indep": true,
+  "boole_holds_dep": true,
+  "bonf_le_alpha_all": true,
+  "all_covered_indep": true,
+  "m_first_fwer_over_half": 14,
+  "_env": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39",
+    "seed": 20261210
+  }
+}
