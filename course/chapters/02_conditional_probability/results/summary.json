@@ -1,0 +1,370 @@
+{
+  "pvalue_excess_misses": 0.02591562953596354,
+  "n_mc_checks": 34,
+  "n_not_covered": 5,
+  "not_covered": [
+    {
+      "where": "medical.ppv_curve_mc.0.check",
+      "p_hat": 0.020033191085822664,
+      "p_true": 0.018664047151277015,
+      "covered": false,
+      "z": 2.2760471309976738,
+      "n": 50616,
+      "pvalue": 0.02444176976665022
+    },
+    {
+      "where": "medical.ppv_curve_mc.2.check",
+      "p_hat": 0.6814845460835575,
+      "p_true": 0.6785714285714286,
+      "covered": false,
+      "z": 2.3354901873910983,
+      "n": 140191,
+      "pvalue": 0.019485898191655533
+    },
+    {
+      "where": "medical.ppv_curve_mc.4.check",
+      "p_hat": 0.4823181180869294,
+      "p_true": 0.4896907216494845,
+      "covered": false,
+      "z": -2.0466214756672594,
+      "n": 19257,
+      "pvalue": 0.04136894333218229
+    },
+    {
+      "where": "paradoxes.monty.by_q.0.75.check",
+      "p_hat": 0.5700336838786833,
+      "p_true": 0.5714285714285714,
+      "covered": false,
+      "z": -2.153412969909336,
+      "n": 583662,
+      "pvalue": 0.03131592061680461
+    },
+    {
+      "where": "paradoxes.bertrand_box.check",
+      "p_hat": 0.6650135184859296,
+      "p_true": 0.6666666666666666,
+      "covered": false,
+      "z": -2.479861131664739,
+      "n": 500056,
+      "pvalue": 0.01321715945607153
+    }
+  ],
+  "expected_not_covered": 1.7000000000000002,
+  "max_abs_z": 2.479861131664739,
+  "checks": [
+    {
+      "where": "medical.base.mc_ppv",
+      "p_hat": 0.16025283509946087,
+      "p_true": 0.16101694915254236,
+      "covered": true,
+      "z": -0.5056999506668005,
+      "n": 59169,
+      "pvalue": 0.6186677937178009
+    },
+    {
+      "where": "medical.base.mc_npv",
+      "p_hat": 0.9994494229037946,
+      "p_true": 0.9994686503719448,
+      "covered": true,
+      "z": -0.8092880569399072,
+      "n": 940831,
+      "pvalue": 0.4205779331331774
+    },
+    {
+      "where": "medical.ppv_curve_mc.0.check",
+      "p_hat": 0.020033191085822664,
+      "p_true": 0.018664047151277015,
+      "covered": false,
+      "z": 2.2760471309976738,
+      "n": 50616,
+      "pvalue": 0.02444176976665022
+    },
+    {
+      "where": "medical.ppv_curve_mc.1.check",
+      "p_hat": 0.16003842135418422,
+      "p_true": 0.16101694915254236,
+      "covered": true,
+      "z": -0.648547615488002,
+      "n": 59342,
+      "pvalue": 0.5207389588678032
+    },
+    {
+      "where": "medical.ppv_curve_mc.2.check",
+      "p_hat": 0.6814845460835575,
+      "p_true": 0.6785714285714286,
+      "covered": false,
+      "z": 2.3354901873910983,
+      "n": 140191,
+      "pvalue": 0.019485898191655533
+    },
+    {
+      "where": "medical.ppv_curve_mc.3.check",
+      "p_hat": 0.08555220056729801,
+      "p_true": 0.08683729433272395,
+      "covered": true,
+      "z": -0.47708724397730723,
+      "n": 10929,
+      "pvalue": 0.6465363754479236
+    },
+    {
+      "where": "medical.ppv_curve_mc.4.check",
+      "p_hat": 0.4823181180869294,
+      "p_true": 0.4896907216494845,
+      "covered": false,
+      "z": -2.0466214756672594,
+      "n": 19257,
+      "pvalue": 0.04136894333218229
+    },
+    {
+      "where": "medical.ppv_curve_mc.5.check",
+      "p_hat": 0.9132282901664526,
+      "p_true": 0.9134615384615384,
+      "covered": true,
+      "z": -0.2669108372749864,
+      "n": 103513,
+      "pvalue": 0.7865124535998327
+    },
+    {
+      "where": "medical.sequential.rows.1.mc_correlated",
+      "p_hat": 0.16055917480998913,
+      "p_true": 0.16101694915254236,
+      "covered": true,
+      "z": -0.42763560457748206,
+      "n": 117888,
+      "pvalue": 0.6716086280190023
+    },
+    {
+      "where": "medical.sequential.rows.1.mc_independent",
+      "p_hat": 0.16121934020373313,
+      "p_true": 0.16101694915254236,
+      "covered": true,
+      "z": 0.18891771398424917,
+      "n": 117703,
+      "pvalue": 0.8490515815915344
+    },
+    {
+      "where": "medical.sequential.rows.2.mc_correlated",
+      "p_hat": 0.3496151453895195,
+      "p_true": 0.3504037894082932,
+      "covered": true,
+      "z": -0.37493771101960094,
+      "n": 51448,
+      "pvalue": 0.7116569388876495
+    },
+    {
+      "where": "medical.sequential.rows.2.mc_independent",
+      "p_hat": 0.785402288809295,
+      "p_true": 0.7847826086956522,
+      "covered": true,
+      "z": 0.22814714159247798,
+      "n": 22894,
+      "pvalue": 0.8281301010024875
+    },
+    {
+      "where": "medical.sequential.rows.3.mc_correlated",
+      "p_hat": 0.5589569531020528,
+      "p_true": 0.5568158349688462,
+      "covered": true,
+      "z": 0.7544738485346624,
+      "n": 30641,
+      "pvalue": 0.45130305257739733
+    },
+    {
+      "where": "medical.sequential.rows.3.mc_independent",
+      "p_hat": 0.9866535706031893,
+      "p_true": 0.9857717734981316,
+      "covered": true,
+      "z": 0.9795543501692474,
+      "n": 17308,
+      "pvalue": 0.3518691862691922
+    },
+    {
+      "where": "medical.sequential.rows.4.mc_correlated",
+      "p_hat": 0.7452830188679245,
+      "p_true": 0.744346065607886,
+      "covered": true,
+      "z": 0.317388203060796,
+      "n": 21836,
+      "pvalue": 0.7563629339088735
+    },
+    {
+      "where": "medical.sequential.rows.4.mc_independent",
+      "p_hat": 0.9995084485407066,
+      "p_true": 0.9992409139702499,
+      "covered": true,
+      "z": 1.2392525014789586,
+      "n": 16275,
+      "pvalue": 0.2546362885272144
+    },
+    {
+      "where": "naive_bayes.levels.0.check",
+      "p_hat": 0.03294886271979351,
+      "p_true": 0.03263497179693797,
+      "covered": true,
+      "z": 0.8796962860041245,
+      "n": 247960,
+      "pvalue": 0.3779963822233413
+    },
+    {
+      "where": "naive_bayes.levels.1.check",
+      "p_hat": 0.15446581494259468,
+      "p_true": 0.15517241379310354,
+      "covered": true,
+      "z": -1.1807833482550831,
+      "n": 366081,
+      "pvalue": 0.23891015529561355
+    },
+    {
+      "where": "naive_bayes.levels.2.check",
+      "p_hat": 0.5008953212367169,
+      "p_true": 0.5000000000000001,
+      "covered": true,
+      "z": 0.9203118438518255,
+      "n": 264151,
+      "pvalue": 0.3584272283666702
+    },
+    {
+      "where": "naive_bayes.levels.3.check",
+      "p_hat": 0.8445093918297649,
+      "p_true": 0.8448275862068966,
+      "covered": true,
+      "z": -0.3067178886087118,
+      "n": 121808,
+      "pvalue": 0.7576052525437933
+    },
+    {
+      "where": "paradoxes.monty.by_q.0.0.check",
+      "p_hat": 1.0,
+      "p_true": 1.0,
+      "covered": true,
+      "z": NaN,
+      "n": 333135,
+      "pvalue": NaN
+    },
+    {
+      "where": "paradoxes.monty.by_q.0.25.check",
+      "p_hat": 0.800368488477538,
+      "p_true": 0.8,
+      "covered": true,
+      "z": 0.5947679702509735,
+      "n": 416838,
+      "pvalue": 0.553552812851298
+    },
+    {
+      "where": "paradoxes.monty.by_q.0.5.check",
+      "p_hat": 0.6672575365925878,
+      "p_true": 0.6666666666666666,
+      "covered": true,
+      "z": 0.8861524313283854,
+      "n": 499828,
+      "pvalue": 0.37607466965133474
+    },
+    {
+      "where": "paradoxes.monty.by_q.0.75.check",
+      "p_hat": 0.5700336838786833,
+      "p_true": 0.5714285714285714,
+      "covered": false,
+      "z": -2.153412969909336,
+      "n": 583662,
+      "pvalue": 0.03131592061680461
+    },
+    {
+      "where": "paradoxes.monty.by_q.1.0.check",
+      "p_hat": 0.49940085275375273,
+      "p_true": 0.5,
+      "covered": true,
+      "z": -0.978487250557272,
+      "n": 666781,
+      "pvalue": 0.32843916105345167
+    },
+    {
+      "where": "paradoxes.monty.ignorant_check",
+      "p_hat": 0.5004646239252752,
+      "p_true": 0.5,
+      "covered": true,
+      "z": 0.5358522052022378,
+      "n": 332527,
+      "pvalue": 0.593259924643783
+    },
+    {
+      "where": "paradoxes.monty.unconditional_switch_check",
+      "p_hat": 0.666873,
+      "p_true": 0.6666666666666666,
+      "covered": true,
+      "z": 0.4376990975546555,
+      "n": 1000000,
+      "pvalue": 0.6621172385333371
+    },
+    {
+      "where": "paradoxes.two_children.mc_atleast1",
+      "p_hat": 0.3331875784876513,
+      "p_true": 0.3333333333333333,
+      "covered": true,
+      "z": -0.26778981324079126,
+      "n": 750118,
+      "pvalue": 0.7894897329707407
+    },
+    {
+      "where": "paradoxes.two_children.mc_older",
+      "p_hat": 0.4997800351943689,
+      "p_true": 0.5,
+      "covered": true,
+      "z": -0.3111020965497754,
+      "n": 500080,
+      "pvalue": 0.7567982675135206
+    },
+    {
+      "where": "paradoxes.two_children.mc_tuesday",
+      "p_hat": 0.4820351922270578,
+      "p_true": 0.48148148148148145,
+      "covered": true,
+      "z": 0.4121572381459067,
+      "n": 138326,
+      "pvalue": 0.6805902076151449
+    },
+    {
+      "where": "paradoxes.two_children.mc_random_child",
+      "p_hat": 0.49885231831699967,
+      "p_true": 0.5,
+      "covered": true,
+      "z": -1.6247054720473981,
+      "n": 501010,
+      "pvalue": 0.10452675827095044
+    },
+    {
+      "where": "paradoxes.bertrand_box.check",
+      "p_hat": 0.6650135184859296,
+      "p_true": 0.6666666666666666,
+      "covered": false,
+      "z": -2.479861131664739,
+      "n": 500056,
+      "pvalue": 0.01321715945607153
+    },
+    {
+      "where": "paradoxes.prosecutor.mc_identified_N1000",
+      "p_hat": 0.502844771159559,
+      "p_true": 0.5002501250625313,
+      "covered": true,
+      "z": 0.7313221633551336,
+      "n": 19861,
+      "pvalue": 0.46487278683042943
+    },
+    {
+      "where": "paradoxes.prosecutor.mc_trawl_N1e6",
+      "p_hat": 0.631647,
+      "p_true": 0.6321207427789335,
+      "covered": true,
+      "z": -0.9824035697891494,
+      "n": 1000000,
+      "pvalue": 0.3261490744892407
+    }
+  ],
+  "_env": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Linux-6.18.44-fc-v1523-x86_64-with-glibc2.39",
+    "seed": 20261210
+  }
+}

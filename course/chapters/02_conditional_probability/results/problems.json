@@ -1,0 +1,78 @@
+{
+  "z1": {
+    "P_U1_given_W": {
+      "num": 3,
+      "den": 4,
+      "float": 0.75
+    },
+    "P_W": {
+      "num": 2,
+      "den": 5,
+      "float": 0.4
+    }
+  },
+  "z2": {
+    "PPV1": {
+      "num": 98,
+      "den": 1595,
+      "float": 0.061442006269592474
+    },
+    "PPV2": {
+      "num": 9604,
+      "den": 14095,
+      "float": 0.6813763746009223
+    }
+  },
+  "z3": {
+    "stay": {
+      "num": 1,
+      "den": 4,
+      "float": 0.25
+    },
+    "switch": {
+      "num": 3,
+      "den": 8,
+      "float": 0.375
+    }
+  },
+  "z4": {
+    "P_exactly2": {
+      "num": 113,
+      "den": 250,
+      "float": 0.452
+    },
+    "P_first_given_2": {
+      "num": 57,
+      "den": 113,
+      "float": 0.504424778761062
+    }
+  },
+  "z5": {
+    "P_spam_given_word": {
+      "num": 10,
+      "den": 11,
+      "float": 0.9090909090909091
+    }
+  },
+  "k3": {
+    "pairwise": true,
+    "P_ABC": {
+      "num": 1,
+      "den": 4,
+      "float": 0.25
+    },
+    "prod": {
+      "num": 1,
+      "den": 8,
+      "float": 0.125
+    }
+  },
+  "_env": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Linux-6.18.44-fc-v1523-x86_64-with-glibc2.39",
+    "seed": 20261210
+  }
+}
