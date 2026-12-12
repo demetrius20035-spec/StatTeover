@@ -1,0 +1,397 @@
+{
+  "pvalue_excess_misses": 0.6009359348767851,
+  "n_mc_checks": 40,
+  "n_not_covered": 2,
+  "not_covered": [
+    {
+      "where": "mixed.rain.check_dry",
+      "p_hat": 0.5805479452054795,
+      "p_true": 0.6,
+      "covered": false,
+      "z": -2.398867693318169,
+      "n": 3650,
+      "pvalue": 0.017207893202202965
+    },
+    {
+      "where": "transform.inverse.discrete.checks.0",
+      "p_hat": 0.10238,
+      "p_true": 0.1,
+      "covered": false,
+      "z": 2.508740277066907,
+      "n": 100000,
+      "pvalue": 0.012297698436171133
+    }
+  ],
+  "expected_not_covered": 2.0,
+  "max_abs_z": 2.508740277066907,
+  "checks": [
+    {
+      "where": "cdf.dice.mc_P7",
+      "p_hat": 0.166047,
+      "p_true": 0.16666666666666666,
+      "covered": true,
+      "z": -1.6627401480688182,
+      "n": 1000000,
+      "pvalue": 0.09645403021229705
+    },
+    {
+      "where": "cdf.dice.mc_4_7",
+      "p_hat": 0.416187,
+      "p_true": 0.4166666666666667,
+      "covered": true,
+      "z": -0.9729415780435593,
+      "n": 1000000,
+      "pvalue": 0.33075054279427835
+    },
+    {
+      "where": "cdf.geometric.mc_gt_10",
+      "p_hat": 0.16095,
+      "p_true": 0.16150558288984573,
+      "covered": true,
+      "z": -1.509749884259196,
+      "n": 1000000,
+      "pvalue": 0.13116492646782626
+    },
+    {
+      "where": "cdf.geometric.mc_gt_10_rolls",
+      "p_hat": 0.161615,
+      "p_true": 0.16150558288984573,
+      "covered": true,
+      "z": 0.13297083034100574,
+      "n": 200000,
+      "pvalue": 0.8936563033621288
+    },
+    {
+      "where": "cdf.mixed.mc_atom",
+      "p_hat": 0.249621,
+      "p_true": 0.25,
+      "covered": true,
+      "z": -0.8752630080914505,
+      "n": 1000000,
+      "pvalue": 0.382059267544015
+    },
+    {
+      "where": "cdf.mixed.mc_le_half",
+      "p_hat": 0.124876,
+      "p_true": 0.125,
+      "covered": true,
+      "z": -0.3749407572251507,
+      "n": 1000000,
+      "pvalue": 0.7088293145008244
+    },
+    {
+      "where": "continuous.density_not_prob.check",
+      "p_hat": 0.079522,
+      "p_true": 0.07965567455405798,
+      "covered": true,
+      "z": -0.49370237292863706,
+      "n": 1000000,
+      "pvalue": 0.6232770354463573
+    },
+    {
+      "where": "ecdf.binomial.check_eq_6",
+      "p_hat": 0.19252,
+      "p_true": 0.19163898275344254,
+      "covered": true,
+      "z": 0.7078476601570657,
+      "n": 100000,
+      "pvalue": 0.4795471034879554
+    },
+    {
+      "where": "ecdf.binomial.check_le_3",
+      "p_hat": 0.10757,
+      "p_true": 0.10708680450373087,
+      "covered": true,
+      "z": 0.49414030337352716,
+      "n": 100000,
+      "pvalue": 0.6199046439621669
+    },
+    {
+      "where": "ecdf.distribution_free.size.N(0,1)",
+      "p_hat": 0.0524,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 1.1011955225786962,
+      "n": 10000,
+      "pvalue": 0.27075594899762045
+    },
+    {
+      "where": "ecdf.distribution_free.size.Exp(1)",
+      "p_hat": 0.0464,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -1.6517932838680476,
+      "n": 10000,
+      "pvalue": 0.10326990328414798
+    },
+    {
+      "where": "ecdf.distribution_free.size.Cauchy",
+      "p_hat": 0.0521,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 0.9635460822563584,
+      "n": 10000,
+      "pvalue": 0.33521271628172944
+    },
+    {
+      "where": "ecdf.distribution_free.size.U(0,1)",
+      "p_hat": 0.0494,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -0.2752988806446756,
+      "n": 10000,
+      "pvalue": 0.8007782566293767
+    },
+    {
+      "where": "ecdf.dkw.20.check_vs_exact",
+      "p_hat": 0.962,
+      "p_true": 0.960809391486896,
+      "covered": true,
+      "z": 0.6135632799208651,
+      "n": 10000,
+      "pvalue": 0.5707287713691311
+    },
+    {
+      "where": "ecdf.dkw.100.check_vs_exact",
+      "p_hat": 0.9536,
+      "p_true": 0.954665666546832,
+      "covered": true,
+      "z": -0.5122501135988787,
+      "n": 10000,
+      "pvalue": 0.5969961078054409
+    },
+    {
+      "where": "ecdf.dkw.1000.check_vs_exact",
+      "p_hat": 0.9518,
+      "p_true": 0.9514462397863094,
+      "covered": true,
+      "z": 0.16459075065295112,
+      "n": 10000,
+      "pvalue": 0.8889980382660128
+    },
+    {
+      "where": "mixed.rain.check_dry",
+      "p_hat": 0.5805479452054795,
+      "p_true": 0.6,
+      "covered": false,
+      "z": -2.398867693318169,
+      "n": 3650,
+      "pvalue": 0.017207893202202965
+    },
+    {
+      "where": "mixed.rain.check_gt_10",
+      "p_hat": 0.032916,
+      "p_true": 0.032833999449559524,
+      "covered": true,
+      "z": 0.4601552314554584,
+      "n": 1000000,
+      "pvalue": 0.6454062798679774
+    },
+    {
+      "where": "mixed.rain.check_le_2",
+      "p_hat": 0.757347,
+      "p_true": 0.7573877361149466,
+      "covered": true,
+      "z": -0.0950307371215644,
+      "n": 1000000,
+      "pvalue": 0.924727930324367
+    },
+    {
+      "where": "mixed.rain.check_eq_0",
+      "p_hat": 0.599775,
+      "p_true": 0.6,
+      "covered": true,
+      "z": -0.4592793267719087,
+      "n": 1000000,
+      "pvalue": 0.6460337222221473
+    },
+    {
+      "where": "mixed.cantor.check_le_third",
+      "p_hat": 0.500549,
+      "p_true": 0.5,
+      "covered": true,
+      "z": 1.0980000000000434,
+      "n": 1000000,
+      "pvalue": 0.27264138397174953
+    },
+    {
+      "where": "mixed.cantor.check_le_quarter",
+      "p_hat": 0.333647,
+      "p_true": 0.3333333333333333,
+      "covered": true,
+      "z": 0.6653874810966375,
+      "n": 1000000,
+      "pvalue": 0.506028828716228
+    },
+    {
+      "where": "mixed.cantor.check_le_tenth",
+      "p_hat": 0.199693,
+      "p_true": 0.2,
+      "covered": true,
+      "z": -0.7675000000000043,
+      "n": 1000000,
+      "pvalue": 0.44352756756393075
+    },
+    {
+      "where": "pit.models.correct.cover90",
+      "p_hat": 0.897,
+      "p_true": 0.9,
+      "covered": true,
+      "z": -0.7071067811865482,
+      "n": 5000,
+      "pvalue": 0.4794609055336219
+    },
+    {
+      "where": "pit.models.climatological.cover90_check",
+      "p_hat": 0.9056,
+      "p_true": 0.9,
+      "covered": true,
+      "z": 1.3199326582148743,
+      "n": 5000,
+      "pvalue": 0.1947931906897603
+    },
+    {
+      "where": "problems.z3.check_gt_3",
+      "p_hat": 0.223224,
+      "p_true": 0.22313016014842982,
+      "covered": true,
+      "z": 0.2253896882914013,
+      "n": 1000000,
+      "pvalue": 0.8213769983413843
+    },
+    {
+      "where": "problems.z3.check_q90",
+      "p_hat": 0.899848,
+      "p_true": 0.9,
+      "covered": true,
+      "z": -0.5066666666668034,
+      "n": 1000000,
+      "pvalue": 0.6123885606622477
+    },
+    {
+      "where": "problems.z3.check_memoryless",
+      "p_hat": 0.22382338789257783,
+      "p_true": 0.22313016014842982,
+      "covered": true,
+      "z": 1.0098623446829627,
+      "n": 367857,
+      "pvalue": 0.3125778456780274
+    },
+    {
+      "where": "problems.z4.check_le_quarter",
+      "p_hat": 0.333427,
+      "p_true": 0.3333333333333333,
+      "covered": true,
+      "z": 0.19869700551340266,
+      "n": 1000000,
+      "pvalue": 0.8427763729267791
+    },
+    {
+      "where": "problems.z4.check_le_2",
+      "p_hat": 0.804585,
+      "p_true": 0.8047378541243649,
+      "covered": true,
+      "z": -0.3856034557056776,
+      "n": 1000000,
+      "pvalue": 0.6995178877689676
+    },
+    {
+      "where": "problems.z5.check_zero",
+      "p_hat": 0.393149,
+      "p_true": 0.3934693402873666,
+      "covered": true,
+      "z": -0.6557370653563203,
+      "n": 1000000,
+      "pvalue": 0.5124417496209442
+    },
+    {
+      "where": "problems.z5.check_gt_1000",
+      "p_hat": 0.223517,
+      "p_true": 0.22313016014842982,
+      "covered": true,
+      "z": 0.9291331146115471,
+      "n": 1000000,
+      "pvalue": 0.35262104351498724
+    },
+    {
+      "where": "problems.z5.check_le_median",
+      "p_hat": 0.499714,
+      "p_true": 0.5,
+      "covered": true,
+      "z": -0.5720000000000169,
+      "n": 1000000,
+      "pvalue": 0.5679996645819391
+    },
+    {
+      "where": "problems.k5.check",
+      "p_hat": 0.299557,
+      "p_true": 0.3,
+      "covered": true,
+      "z": -0.9667052537453834,
+      "n": 1000000,
+      "pvalue": 0.33423727411263915
+    },
+    {
+      "where": "transform.inverse.discrete.checks.0",
+      "p_hat": 0.10238,
+      "p_true": 0.1,
+      "covered": false,
+      "z": 2.508740277066907,
+      "n": 100000,
+      "pvalue": 0.012297698436171133
+    },
+    {
+      "where": "transform.inverse.discrete.checks.1",
+      "p_hat": 0.19814,
+      "p_true": 0.2,
+      "covered": true,
+      "z": -1.4704591119782966,
+      "n": 100000,
+      "pvalue": 0.14250910602869724
+    },
+    {
+      "where": "transform.inverse.discrete.checks.2",
+      "p_hat": 0.29901,
+      "p_true": 0.3,
+      "covered": true,
+      "z": -0.6831649037489245,
+      "n": 100000,
+      "pvalue": 0.4966853969626832
+    },
+    {
+      "where": "transform.inverse.discrete.checks.3",
+      "p_hat": 0.40047,
+      "p_true": 0.4,
+      "covered": true,
+      "z": 0.3033836954528953,
+      "n": 100000,
+      "pvalue": 0.7615983944331115
+    },
+    {
+      "where": "transform.pit_discrete.check_F_le_half",
+      "p_hat": 0.42348,
+      "p_true": 0.42319008112684364,
+      "covered": true,
+      "z": 0.18556342850635466,
+      "n": 100000,
+      "pvalue": 0.852747074349693
+    },
+    {
+      "where": "transform.pit_discrete.check_V_le_half",
+      "p_hat": 0.5003,
+      "p_true": 0.5,
+      "covered": true,
+      "z": 0.18973665961008185,
+      "n": 100000,
+      "pvalue": 0.8519944719324996
+    }
+  ],
+  "_env": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "seed": 20261210
+  }
+}
