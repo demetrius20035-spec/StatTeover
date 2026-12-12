@@ -1,0 +1,258 @@
+{
+  "poker": {
+    "n_hands": 2598960,
+    "rows": [
+      {
+        "name": "straight_flush",
+        "formula": "10·4",
+        "count_formula": 40,
+        "count_enum": 40,
+        "match": true,
+        "prob": {
+          "num": 1,
+          "den": 64974,
+          "float": 1.5390771693292702e-05
+        },
+        "one_in": 64974.0
+      },
+      {
+        "name": "four_of_a_kind",
+        "formula": "13·12·4",
+        "count_formula": 624,
+        "count_enum": 624,
+        "match": true,
+        "prob": {
+          "num": 1,
+          "den": 4165,
+          "float": 0.00024009603841536616
+        },
+        "one_in": 4165.0
+      },
+      {
+        "name": "full_house",
+        "formula": "13·C(4,3)·12·C(4,2)",
+        "count_formula": 3744,
+        "count_enum": 3744,
+        "match": true,
+        "prob": {
+          "num": 6,
+          "den": 4165,
+          "float": 0.0014405762304921968
+        },
+        "one_in": 694.1666666666666
+      },
+      {
+        "name": "flush",
+        "formula": "4·C(13,5) − 40",
+        "count_formula": 5108,
+        "count_enum": 5108,
+        "match": true,
+        "prob": {
+          "num": 1277,
+          "den": 649740,
+          "float": 0.001965401545233478
+        },
+        "one_in": 508.80187940485513
+      },
+      {
+        "name": "straight",
+        "formula": "10·4⁵ − 40",
+        "count_formula": 10200,
+        "count_enum": 10200,
+        "match": true,
+        "prob": {
+          "num": 5,
+          "den": 1274,
+          "float": 0.003924646781789639
+        },
+        "one_in": 254.8
+      },
+      {
+        "name": "three_of_a_kind",
+        "formula": "13·C(4,3)·C(12,2)·4²",
+        "count_formula": 54912,
+        "count_enum": 54912,
+        "match": true,
+        "prob": {
+          "num": 88,
+          "den": 4165,
+          "float": 0.02112845138055222
+        },
+        "one_in": 47.32954545454545
+      },
+      {
+        "name": "two_pair",
+        "formula": "C(13,2)·C(4,2)²·11·4",
+        "count_formula": 123552,
+        "count_enum": 123552,
+        "match": true,
+        "prob": {
+          "num": 198,
+          "den": 4165,
+          "float": 0.0475390156062425
+        },
+        "one_in": 21.035353535353536
+      },
+      {
+        "name": "one_pair",
+        "formula": "13·C(4,2)·C(12,3)·4³",
+        "count_formula": 1098240,
+        "count_enum": 1098240,
+        "match": true,
+        "prob": {
+          "num": 352,
+          "den": 833,
+          "float": 0.4225690276110444
+        },
+        "one_in": 2.366477272727273
+      },
+      {
+        "name": "high_card",
+        "formula": "(C(13,5) − 10)(4⁵ − 4)",
+        "count_formula": 1302540,
+        "count_enum": 1302540,
+        "match": true,
+        "prob": {
+          "num": 1277,
+          "den": 2548,
+          "float": 0.5011773940345369
+        },
+        "one_in": 1.9953014878621769
+      }
+    ],
+    "all_match": true,
+    "sum_formulas": 2598960,
+    "royal_enum": 4,
+    "at_least_one_ace_enum": 886656,
+    "at_least_one_ace_formula": 886656,
+    "at_least_one_ace_wrong": 999600,
+    "two_pair_wrong_ordered": 247104
+  },
+  "lottery": {
+    "n_tickets": 13983816,
+    "rows": [
+      {
+        "k": 0,
+        "count_formula": 6096454,
+        "count_enum": 6096454,
+        "match": true,
+        "prob": {
+          "num": 435461,
+          "den": 998844,
+          "float": 0.4359649755116915
+        },
+        "scipy": 0.4359649755116915,
+        "abs_diff_scipy": 0.0,
+        "one_in": 2.293762242772602
+      },
+      {
+        "k": 1,
+        "count_formula": 5775588,
+        "count_enum": 5775588,
+        "match": true,
+        "prob": {
+          "num": 68757,
+          "den": 166474,
+          "float": 0.4130194504847604
+        },
+        "scipy": 0.41301945048476046,
+        "abs_diff_scipy": 5.551115123125783e-17,
+        "one_in": 2.421193478482191
+      },
+      {
+        "k": 2,
+        "count_formula": 1851150,
+        "count_enum": 1851150,
+        "match": true,
+        "prob": {
+          "num": 44075,
+          "den": 332948,
+          "float": 0.13237802900152576
+        },
+        "scipy": 0.13237802900152576,
+        "abs_diff_scipy": 0.0,
+        "one_in": 7.554123652864436
+      },
+      {
+        "k": 3,
+        "count_formula": 246820,
+        "count_enum": 246820,
+        "match": true,
+        "prob": {
+          "num": 8815,
+          "den": 499422,
+          "float": 0.017650403866870102
+        },
+        "scipy": 0.017650403866870105,
+        "abs_diff_scipy": 3.469446951953614e-18,
+        "one_in": 56.655927396483264
+      },
+      {
+        "k": 4,
+        "count_formula": 13545,
+        "count_enum": 13545,
+        "match": true,
+        "prob": {
+          "num": 645,
+          "den": 665896,
+          "float": 0.000968619724401408
+        },
+        "scipy": 0.0009686197244014081,
+        "abs_diff_scipy": 1.0842021724855044e-19,
+        "one_in": 1032.3968992248062
+      },
+      {
+        "k": 5,
+        "count_formula": 258,
+        "count_enum": 258,
+        "match": true,
+        "prob": {
+          "num": 43,
+          "den": 2330636,
+          "float": 1.8449899512407772e-05
+        },
+        "scipy": 1.8449899512407775e-05,
+        "abs_diff_scipy": 3.3881317890172014e-21,
+        "one_in": 54200.83720930233
+      },
+      {
+        "k": 6,
+        "count_formula": 1,
+        "count_enum": 1,
+        "match": true,
+        "prob": {
+          "num": 1,
+          "den": 13983816,
+          "float": 7.151123842018516e-08
+        },
+        "scipy": 7.151123842018517e-08,
+        "abs_diff_scipy": 1.3234889800848443e-23,
+        "one_in": 13983816.0
+      }
+    ],
+    "all_match": true,
+    "P_at_least_3": {
+      "num": 4654,
+      "den": 249711,
+      "float": 0.01863754500202234
+    },
+    "mean_matches": {
+      "num": 36,
+      "den": 49,
+      "float": 0.7346938775510204
+    },
+    "mean_formula": {
+      "num": 36,
+      "den": 49,
+      "float": 0.7346938775510204
+    }
+  },
+  "_env": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "seed": 20261210
+  }
+}

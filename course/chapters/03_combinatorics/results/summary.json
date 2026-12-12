@@ -1,0 +1,117 @@
+{
+  "pvalue_excess_misses": 1.0,
+  "n_mc_checks": 11,
+  "n_not_covered": 0,
+  "not_covered": [],
+  "expected_not_covered": 0.55,
+  "max_abs_z": 1.8774137526821322,
+  "checks": [
+    {
+      "where": "formulas.dalembert.mc_one_head",
+      "p_hat": 0.499657,
+      "p_true": 0.5,
+      "covered": true,
+      "z": -0.6859999999999644,
+      "n": 1000000,
+      "pvalue": 0.49334394009187926
+    },
+    {
+      "where": "formulas.dalembert.mc_dice_11",
+      "p_hat": 0.027871,
+      "p_true": 0.027777777777777776,
+      "covered": true,
+      "z": 0.5672675357737893,
+      "n": 1000000,
+      "pvalue": 0.569384558895538
+    },
+    {
+      "where": "formulas.dalembert.mc_dice_12",
+      "p_hat": 0.055483,
+      "p_true": 0.05555555555555555,
+      "covered": true,
+      "z": -0.3167515262974479,
+      "n": 1000000,
+      "pvalue": 0.7532733559679466
+    },
+    {
+      "where": "permtest.mc",
+      "p_hat": 0.2335,
+      "p_true": 0.2338772338772339,
+      "covered": true,
+      "z": -0.08911843042032674,
+      "n": 10000,
+      "pvalue": 0.9341064309211402
+    },
+    {
+      "where": "permtest.size.rows.0.01.check",
+      "p_hat": 0.007,
+      "p_true": 0.009945609945609946,
+      "covered": true,
+      "z": -1.8774137526821322,
+      "n": 4000,
+      "pvalue": 0.06608877813416568
+    },
+    {
+      "where": "permtest.size.rows.0.05.check",
+      "p_hat": 0.0525,
+      "p_true": 0.049883449883449886,
+      "covered": true,
+      "z": 0.7601378724754213,
+      "n": 4000,
+      "pvalue": 0.4455674135508116
+    },
+    {
+      "where": "permtest.size.rows.0.1.check",
+      "p_hat": 0.10025,
+      "p_true": 0.09992229992229992,
+      "covered": true,
+      "z": 0.06910911447549144,
+      "n": 4000,
+      "pvalue": 0.9369649110041642
+    },
+    {
+      "where": "random_walk.return_prob.0.check",
+      "p_hat": 0.246022,
+      "p_true": 0.24609375,
+      "covered": true,
+      "z": -0.16657619651628902,
+      "n": 1000000,
+      "pvalue": 0.8690738644752349
+    },
+    {
+      "where": "random_walk.return_prob.1.check",
+      "p_hat": 0.079599,
+      "p_true": 0.07958923738717877,
+      "covered": true,
+      "z": 0.03607015843801299,
+      "n": 1000000,
+      "pvalue": 0.9705270735363342
+    },
+    {
+      "where": "random_walk.return_prob.2.check",
+      "p_hat": 0.02519,
+      "p_true": 0.0252250181783608,
+      "covered": true,
+      "z": -0.09987128026341593,
+      "n": 200000,
+      "pvalue": 0.9261508139334105
+    },
+    {
+      "where": "random_walk.excursion.check",
+      "p_hat": 0.041075,
+      "p_true": 0.041015625,
+      "covered": true,
+      "z": 0.2993802799648165,
+      "n": 1000000,
+      "pvalue": 0.7641688018185988
+    }
+  ],
+  "_env": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "seed": 20261210
+  }
+}

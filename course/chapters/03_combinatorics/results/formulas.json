@@ -1,0 +1,209 @@
+{
+  "checked": {
+    "ordered_with_replacement": 44,
+    "ordered_without_replacement": 44,
+    "unordered_without_replacement": 44,
+    "divide_by_k_factorial": 44,
+    "divide_by_k_factorial_classes": 38,
+    "unordered_with_replacement": 64,
+    "multiset_permutations": 255,
+    "stars_bars_nonneg": 55,
+    "stars_bars_positive": 55,
+    "lattice_paths": 169,
+    "lattice_paths_words": 49,
+    "row_sum": 61,
+    "sum_squares": 61,
+    "symmetry": 1891,
+    "hockey_stick": 1891,
+    "alternating_sum": 60,
+    "sum_k_binom": 60,
+    "pascal": 1770,
+    "vandermonde": 29791,
+    "binomial_theorem_poly": 60,
+    "binomial_theorem_words": 17,
+    "multinomial_theorem": 15,
+    "negative_binomial_identity": 240,
+    "gbinom_matches_comb": 320,
+    "dalembert_multisets_count": 1,
+    "ace_incl_excl": 1
+  },
+  "violations": {},
+  "table_n5k3": {
+    "n": 5,
+    "k": 3,
+    "ordered_with": 125,
+    "ordered_without": 60,
+    "unordered_without": 10,
+    "unordered_with": 35
+  },
+  "n3k2_lists": {
+    "ordered_with": [
+      "aa",
+      "ab",
+      "ac",
+      "ba",
+      "bb",
+      "bc",
+      "ca",
+      "cb",
+      "cc"
+    ],
+    "ordered_without": [
+      "ab",
+      "ac",
+      "ba",
+      "bc",
+      "ca",
+      "cb"
+    ],
+    "unordered_without": [
+      "ab",
+      "ac",
+      "bc"
+    ],
+    "unordered_with": [
+      "aa",
+      "ab",
+      "ac",
+      "bb",
+      "bc",
+      "cc"
+    ]
+  },
+  "newton_sqrt": {
+    "x": 0.1,
+    "terms": 12,
+    "partial_sum": 1.048808848170158,
+    "sqrt_1_1": 1.0488088481701516,
+    "abs_err": 6.439293542825908e-15
+  },
+  "gbinom_examples": {
+    "half_2": {
+      "num": -1,
+      "den": 8,
+      "float": -0.125
+    },
+    "half_3": {
+      "num": 1,
+      "den": 16,
+      "float": 0.0625
+    },
+    "minus3_2": {
+      "num": 6,
+      "den": 1,
+      "float": 6.0
+    }
+  },
+  "dalembert": {
+    "coins_unordered_outcomes": 3,
+    "P_heads": {
+      "0": {
+        "num": 1,
+        "den": 4,
+        "float": 0.25
+      },
+      "1": {
+        "num": 1,
+        "den": 2,
+        "float": 0.5
+      },
+      "2": {
+        "num": 1,
+        "den": 4,
+        "float": 0.25
+      }
+    },
+    "dalembert_answer": {
+      "num": 1,
+      "den": 3,
+      "float": 0.3333333333333333
+    },
+    "dice_ordered": 36,
+    "dice_multisets": 21,
+    "P_11": {
+      "num": 1,
+      "den": 36,
+      "float": 0.027777777777777776
+    },
+    "P_12": {
+      "num": 1,
+      "den": 18,
+      "float": 0.05555555555555555
+    },
+    "mc_one_head": {
+      "k": 499657,
+      "n": 1000000,
+      "p_hat": 0.499657,
+      "p_true": 0.5,
+      "ci_lo": 0.4986765204193166,
+      "ci_hi": 0.5006374815675185,
+      "covered": true,
+      "z": -0.6859999999999644,
+      "pvalue": 0.49334394009187926
+    },
+    "mc_dice_11": {
+      "k": 27871,
+      "n": 1000000,
+      "p_hat": 0.027871,
+      "p_true": 0.027777777777777776,
+      "ci_lo": 0.027549251654029015,
+      "ci_hi": 0.028195486930497327,
+      "covered": true,
+      "z": 0.5672675357737893,
+      "pvalue": 0.569384558895538
+    },
+    "mc_dice_12": {
+      "k": 55483,
+      "n": 1000000,
+      "p_hat": 0.055483,
+      "p_true": 0.05555555555555555,
+      "ci_lo": 0.05503511180205019,
+      "ci_hi": 0.05593346513412997,
+      "covered": true,
+      "z": -0.3167515262974479,
+      "pvalue": 0.7532733559679466
+    }
+  },
+  "at_least_one_ace": {
+    "correct": 886656,
+    "wrong_overcount": 999600,
+    "by_inclusion_exclusion": 886656
+  },
+  "numbers": {
+    "fact": {
+      "0": 1,
+      "1": 1,
+      "5": 120,
+      "10": 3628800,
+      "13": 6227020800,
+      "20": 2432902008176640000,
+      "52": 80658175170943878571660636856403766975289505440883277824000000000000
+    },
+    "C_10_3": 120,
+    "C_52_5": 2598960,
+    "C_49_6": 13983816,
+    "C_4_2": 6,
+    "A_10_3": 720,
+    "C_5_3": 10,
+    "C_7_3": 35,
+    "fact52_digits": 68,
+    "fact170_float": 7.257415615307999e+306,
+    "fact171_overflow": true,
+    "comb_1000_500_digits": 300,
+    "scipy_comb_rel_err": 6.233309119968112e-13,
+    "scipy_comb_exact_equal": false,
+    "scipy_comb_exact_true_equal": true,
+    "comb_1000_500_lgamma": 299.4318271518636,
+    "comb_1000_500_log10_exact": 299.43182715186373
+  },
+  "total_checked": 37100,
+  "total_violations": 0,
+  "_env": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "seed": 20261210
+  }
+}

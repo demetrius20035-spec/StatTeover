@@ -1,0 +1,197 @@
+{
+  "N": 10000000,
+  "rows": [
+    {
+      "series": "noise",
+      "d": 3,
+      "d_fact": 6,
+      "observed": 6,
+      "H": 2.5849622686784053,
+      "H_norm": 0.9999999102336105,
+      "min_count_observed": 1665550,
+      "windows": 9999998,
+      "patterns_d3_argsort": {
+        "012": 1668137,
+        "021": 1665672,
+        "102": 1666571,
+        "120": 1665550,
+        "201": 1666449,
+        "210": 1667619
+      },
+      "decreasing_count": 1667619
+    },
+    {
+      "series": "noise",
+      "d": 4,
+      "d_fact": 24,
+      "observed": 24,
+      "H": 4.584960913704839,
+      "H_norm": 0.9999996538649297,
+      "min_count_observed": 415761,
+      "windows": 9999997
+    },
+    {
+      "series": "noise",
+      "d": 5,
+      "d_fact": 120,
+      "observed": 120,
+      "H": 6.906882195484646,
+      "H_norm": 0.9999987838052802,
+      "min_count_observed": 82679,
+      "windows": 9999996
+    },
+    {
+      "series": "noise",
+      "d": 6,
+      "d_fact": 720,
+      "observed": 720,
+      "H": 9.491798206930696,
+      "H_norm": 0.9999942172093877,
+      "min_count_observed": 13542,
+      "windows": 9999995
+    },
+    {
+      "series": "noise",
+      "d": 7,
+      "d_fact": 5040,
+      "observed": 5040,
+      "H": 12.29884066968632,
+      "H_norm": 0.9999701323288126,
+      "min_count_observed": 1835,
+      "windows": 9999994
+    },
+    {
+      "series": "ar1",
+      "d": 3,
+      "d_fact": 6,
+      "observed": 6,
+      "H": 2.515413453109563,
+      "H_norm": 0.9730947556909664,
+      "min_count_observed": 1289513,
+      "windows": 9999998,
+      "patterns_d3_argsort": {
+        "012": 2418843,
+        "021": 1289644,
+        "102": 1291326,
+        "120": 1289513,
+        "201": 1291196,
+        "210": 2419476
+      },
+      "decreasing_count": 2419476
+    },
+    {
+      "series": "ar1",
+      "d": 4,
+      "d_fact": 24,
+      "observed": 24,
+      "H": 4.3539328803960196,
+      "H_norm": 0.9496114482313,
+      "min_count_observed": 157110,
+      "windows": 9999997
+    },
+    {
+      "series": "ar1",
+      "d": 5,
+      "d_fact": 120,
+      "observed": 120,
+      "H": 6.428636840336155,
+      "H_norm": 0.9307570101694614,
+      "min_count_observed": 19241,
+      "windows": 9999996
+    },
+    {
+      "series": "ar1",
+      "d": 6,
+      "d_fact": 720,
+      "observed": 720,
+      "H": 8.690768681514655,
+      "H_norm": 0.9156029484774914,
+      "min_count_observed": 1754,
+      "windows": 9999995
+    },
+    {
+      "series": "ar1",
+      "d": 7,
+      "d_fact": 5040,
+      "observed": 5040,
+      "H": 11.108535519241538,
+      "H_norm": 0.9031911243906364,
+      "min_count_observed": 129,
+      "windows": 9999994
+    },
+    {
+      "series": "logistic",
+      "d": 3,
+      "d_fact": 6,
+      "observed": 5,
+      "H": 2.1488971475460192,
+      "H_norm": 0.8313068939864765,
+      "min_count_observed": 665743,
+      "windows": 9999998,
+      "patterns_d3_argsort": {
+        "012": 3335383,
+        "021": 665743,
+        "102": 1332226,
+        "120": 2000082,
+        "201": 2666564,
+        "210": 0
+      },
+      "decreasing_count": 0
+    },
+    {
+      "series": "logistic",
+      "d": 4,
+      "d_fact": 24,
+      "observed": 12,
+      "H": 3.3886279971207696,
+      "H_norm": 0.7390743101143753,
+      "min_count_observed": 318107,
+      "windows": 9999997
+    },
+    {
+      "series": "logistic",
+      "d": 5,
+      "d_fact": 120,
+      "observed": 31,
+      "H": 4.695368650355453,
+      "H_norm": 0.6798093274187408,
+      "min_count_observed": 58635,
+      "windows": 9999996
+    },
+    {
+      "series": "logistic",
+      "d": 6,
+      "d_fact": 720,
+      "observed": 75,
+      "H": 5.975745776381653,
+      "H_norm": 0.6295657671621956,
+      "min_count_observed": 19314,
+      "windows": 9999995
+    },
+    {
+      "series": "logistic",
+      "d": 7,
+      "d_fact": 5040,
+      "observed": 178,
+      "H": 7.196790482268513,
+      "H_norm": 0.5851425938572088,
+      "min_count_observed": 4431,
+      "windows": 9999994
+    }
+  ],
+  "d_fact_enum": {
+    "3": 6,
+    "4": 24,
+    "5": 120,
+    "6": 720,
+    "7": 5040
+  },
+  "_env": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "seed": 20261210
+  }
+}
