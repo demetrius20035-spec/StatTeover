@@ -1,0 +1,70 @@
+{
+  "z1": {
+    "formula": 5040,
+    "brute": 5040,
+    "alt": 5040
+  },
+  "z2": {
+    "formula": 75600,
+    "brute": 75600,
+    "letters": {
+      "С": 2,
+      "Т": 3,
+      "А": 2,
+      "И": 2,
+      "К": 1
+    }
+  },
+  "z3": {
+    "nonneg": 286,
+    "nonneg_brute": 286,
+    "positive": 84,
+    "positive_brute": 84
+  },
+  "z4": {
+    "P": {
+      "num": 1164427407,
+      "den": 9338434700,
+      "float": 0.12469192583206691
+    },
+    "scipy": 0.12469192583206694,
+    "abs_diff": 2.7755575615628914e-17
+  },
+  "z5": {
+    "all": 210,
+    "all_brute": 210,
+    "through": 100,
+    "through_brute": 100,
+    "P_through": {
+      "num": 10,
+      "den": 21,
+      "float": 0.47619047619047616
+    }
+  },
+  "z6": {
+    "P_distinct": {
+      "num": 63,
+      "den": 125,
+      "float": 0.504
+    },
+    "brute": {
+      "num": 63,
+      "den": 125,
+      "float": 0.504
+    },
+    "P_repeat": {
+      "num": 62,
+      "den": 125,
+      "float": 0.496
+    }
+  },
+  "all_ok": true,
+  "_env": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "seed": 20261210
+  }
+}
