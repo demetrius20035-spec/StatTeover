@@ -1,0 +1,251 @@
+{
+  "die": {
+    "mean": {
+      "num": 7,
+      "den": 2,
+      "float": 3.5
+    },
+    "m2": {
+      "num": 91,
+      "den": 6,
+      "float": 15.166666666666666
+    },
+    "var": {
+      "num": 35,
+      "den": 12,
+      "float": 2.9166666666666665
+    },
+    "mu3": {
+      "num": 0,
+      "den": 1,
+      "float": 0.0
+    },
+    "mu4": {
+      "num": 707,
+      "den": 48,
+      "float": 14.729166666666666
+    },
+    "beta2": {
+      "num": 303,
+      "den": 175,
+      "float": 1.7314285714285715
+    },
+    "excess": {
+      "num": -222,
+      "den": 175,
+      "float": -1.2685714285714285
+    },
+    "skew_float": 0.0
+  },
+  "tail_discrete": {
+    "die": {
+      "num": 7,
+      "den": 2,
+      "float": 3.5
+    },
+    "geom": {
+      "num": 6,
+      "den": 1,
+      "float": 6.0
+    }
+  },
+  "tail_rows": [
+    {
+      "name": "N(1, 2²)",
+      "tail": 0.9999999999999998,
+      "direct": 0.9999999999999999,
+      "scipy": 1.0
+    },
+    {
+      "name": "Exp(1)",
+      "tail": 1.0000000000000002,
+      "direct": 0.9999999999999998,
+      "scipy": 1.0
+    },
+    {
+      "name": "Gamma(2.5)",
+      "tail": 2.5000000000023115,
+      "direct": 2.499999999994176,
+      "scipy": 2.5
+    },
+    {
+      "name": "Laplace(0.5, 1)",
+      "tail": 0.49999999997666233,
+      "direct": 0.4999999999999859,
+      "scipy": 0.5
+    },
+    {
+      "name": "t(5)",
+      "tail": 0.0,
+      "direct": 0.0,
+      "scipy": 0.0
+    },
+    {
+      "name": "осадки (атом + Exp)",
+      "tail": 1.5999999999999988,
+      "direct": null,
+      "scipy": null
+    }
+  ],
+  "lotus": {
+    "E X² (N(0,1))": {
+      "via_density": 1.000000000000001,
+      "via_tail_of_g": 1.0000000000000946,
+      "exact": 1.0
+    },
+    "E abs X (N(0,1))": {
+      "via_density": 0.7978845608028643,
+      "via_tail_of_g": 0.7978845608028652,
+      "exact": 0.7978845608028654
+    },
+    "E e^X (N(0,1))": {
+      "via_density": 1.6487212707001293,
+      "via_tail_of_g": 1.6487212707093535,
+      "exact": 1.6487212707001282
+    },
+    "E X² (Exp(1))": {
+      "via_density": 2.0,
+      "via_tail_of_g": 2.0000000000001035,
+      "exact": 2.0
+    }
+  },
+  "random_joint": {
+    "n": 1000,
+    "max_abs_cov_dependent": {
+      "num": 733,
+      "den": 784,
+      "float": 0.9349489795918368
+    }
+  },
+  "two_dice": {
+    "E_sum": {
+      "num": 7,
+      "den": 1,
+      "float": 7.0
+    },
+    "E_prod": {
+      "num": 49,
+      "den": 4,
+      "float": 12.25
+    },
+    "V_sum": {
+      "num": 35,
+      "den": 6,
+      "float": 5.833333333333333
+    },
+    "V_2X": {
+      "num": 35,
+      "den": 3,
+      "float": 11.666666666666666
+    },
+    "E_X_squared": {
+      "num": 91,
+      "den": 6,
+      "float": 15.166666666666666
+    }
+  },
+  "rain": {
+    "raw": {
+      "1": {
+        "num": 8,
+        "den": 5,
+        "float": 1.6
+      },
+      "2": {
+        "num": 64,
+        "den": 5,
+        "float": 12.8
+      },
+      "3": {
+        "num": 768,
+        "den": 5,
+        "float": 153.6
+      },
+      "4": {
+        "num": 12288,
+        "den": 5,
+        "float": 2457.6
+      }
+    },
+    "mean": {
+      "num": 8,
+      "den": 5,
+      "float": 1.6
+    },
+    "var": {
+      "num": 256,
+      "den": 25,
+      "float": 10.24
+    },
+    "sd": 3.2,
+    "mu3": {
+      "num": 12544,
+      "den": 125,
+      "float": 100.352
+    },
+    "mu4": {
+      "num": 1032192,
+      "den": 625,
+      "float": 1651.5072
+    },
+    "skew": 3.0625,
+    "excess": 12.75,
+    "wet_mean": {
+      "num": 4,
+      "den": 1,
+      "float": 4.0
+    },
+    "wet_sd": {
+      "num": 4,
+      "den": 1,
+      "float": 4.0
+    },
+    "wet_skew": 2.0,
+    "wet_excess": 6.0,
+    "mc_mean": 1.5995344806073186,
+    "mc_var": 10.269697077621236,
+    "mc_skew": 3.0742721755356444,
+    "mc_excess": 12.831554678922974,
+    "mc_mean_se": 0.003204636809003672
+  },
+  "rain_loss": {
+    "argmin_l2": 1.6,
+    "min_l2": 10.24,
+    "argmin_l1": 0.0,
+    "min_l1": 1.6,
+    "l1_at_mean": 2.1450241473140457,
+    "l2_at_median": 12.8
+  },
+  "checked": {
+    "die_mean": 1,
+    "die_var": 1,
+    "tail_die": 1,
+    "tail_geom": 1,
+    "direct_geom": 1,
+    "tail_cont": 5,
+    "tail_rain": 1,
+    "tail_die_integral": 1,
+    "lotus": 4,
+    "linearity": 1000,
+    "var_sum_general": 1000,
+    "cov_formula": 1000,
+    "indep_product": 500,
+    "indep_var_add": 500,
+    "two_dice": 1,
+    "best_const": 71,
+    "rain_raw_tail": 4,
+    "rain_l1_formula": 4,
+    "rain_l1_argmin_zero": 1
+  },
+  "violations": {},
+  "total_checked": 4097,
+  "total_violations": 0,
+  "_env": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "seed": 20261210
+  }
+}
