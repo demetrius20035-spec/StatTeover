@@ -1,0 +1,523 @@
+{
+  "n_z_checks": 10,
+  "n_z_outside": 1,
+  "z_outside": [
+    {
+      "where": "modes.ce1.count_mean.mc_mean",
+      "z": -2.2324398143690405
+    }
+  ],
+  "expected_z_outside": 0.5,
+  "pvalue_excess_z": 0.4012630607616211,
+  "max_abs_z_moments": 2.2324398143690405,
+  "max_abs_z_where": "modes.ce1.count_mean.mc_mean",
+  "z_checks": [
+    {
+      "where": "ergodic.logistic.stats.x.mc_mean",
+      "z": -0.1854073283479508
+    },
+    {
+      "where": "ergodic.logistic.stats.x2.mc_mean",
+      "z": -0.18438289488520387
+    },
+    {
+      "where": "ergodic.logistic.stats.ind.mc_mean",
+      "z": 0.0400618710648064
+    },
+    {
+      "where": "ergodic.logistic.stats.lyap.mc_mean",
+      "z": 0.24944327988752416
+    },
+    {
+      "where": "heavy.bc_jumps.count.mc_mean",
+      "z": -0.7891644016506578
+    },
+    {
+      "where": "heavy.s2.exp.rows.0.mean_s2",
+      "z": 1.2870134736167207
+    },
+    {
+      "where": "heavy.s2.exp.rows.1.mean_s2",
+      "z": -0.375051980404227
+    },
+    {
+      "where": "heavy.s2.exp.rows.2.mean_s2",
+      "z": 0.27144183400104605
+    },
+    {
+      "where": "ml.max_mc.mc_mean",
+      "z": 0.4503781307955609
+    },
+    {
+      "where": "modes.ce1.count_mean.mc_mean",
+      "z": -2.2324398143690405
+    }
+  ],
+  "pvalue_excess_misses": 0.4195174998378478,
+  "n_mc_checks": 47,
+  "n_not_covered": 3,
+  "not_covered": [
+    {
+      "where": "ergodic.ar1.rows.2.check",
+      "p_hat": 0.3015,
+      "p_true": 0.31708116380302964,
+      "covered": false,
+      "z": -2.1176789583206164,
+      "n": 4000,
+      "pvalue": 0.03513174599418281
+    },
+    {
+      "where": "ergodic.random_walk.rows.2.check",
+      "p_hat": 0.9626,
+      "p_true": 0.9563526053896744,
+      "covered": false,
+      "z": 2.162199465064182,
+      "n": 5000,
+      "pvalue": 0.02921599211411225
+    },
+    {
+      "where": "gc.gc.unif.3.tail",
+      "p_hat": 0.118,
+      "p_true": 0.1,
+      "covered": false,
+      "z": 2.6832815729997455,
+      "n": 2000,
+      "pvalue": 0.009026759800701048
+    }
+  ],
+  "expected_not_covered": 2.35,
+  "max_abs_z": 2.6832815729997455,
+  "checks": [
+    {
+      "where": "ergodic.ar1.rows.0.check",
+      "p_hat": 0.90975,
+      "p_true": 0.9162946816264688,
+      "covered": true,
+      "z": -1.4945980493422184,
+      "n": 4000,
+      "pvalue": 0.13762158718454237
+    },
+    {
+      "where": "ergodic.ar1.rows.1.check",
+      "p_hat": 0.75025,
+      "p_true": 0.750684886434278,
+      "covered": true,
+      "z": -0.0635773931922511,
+      "n": 4000,
+      "pvalue": 0.9562796344623108
+    },
+    {
+      "where": "ergodic.ar1.rows.2.check",
+      "p_hat": 0.3015,
+      "p_true": 0.31708116380302964,
+      "covered": false,
+      "z": -2.1176789583206164,
+      "n": 4000,
+      "pvalue": 0.03513174599418281
+    },
+    {
+      "where": "ergodic.nonergodic.rows.0.check",
+      "p_hat": 0.62935,
+      "p_true": 0.6335534753768335,
+      "covered": true,
+      "z": -1.2337482884136937,
+      "n": 20000,
+      "pvalue": 0.217682022253475
+    },
+    {
+      "where": "ergodic.nonergodic.rows.1.check",
+      "p_hat": 0.61935,
+      "p_true": 0.6188233932543241,
+      "covered": true,
+      "z": 0.15333981486246448,
+      "n": 20000,
+      "pvalue": 0.8842436602649862
+    },
+    {
+      "where": "ergodic.nonergodic.rows.2.check",
+      "p_hat": 0.61845,
+      "p_true": 0.6172509891849687,
+      "covered": true,
+      "z": 0.34885918550086836,
+      "n": 20000,
+      "pvalue": 0.7324475653349569
+    },
+    {
+      "where": "ergodic.random_walk.rows.0.check",
+      "p_hat": 0.6148,
+      "p_true": 0.6102986559765544,
+      "covered": true,
+      "z": 0.6526645879707684,
+      "n": 5000,
+      "pvalue": 0.5234969231242137
+    },
+    {
+      "where": "ergodic.random_walk.rows.1.check",
+      "p_hat": 0.8606,
+      "p_true": 0.8635033772834252,
+      "covered": true,
+      "z": -0.5979921782710003,
+      "n": 5000,
+      "pvalue": 0.5502910536098695
+    },
+    {
+      "where": "ergodic.random_walk.rows.2.check",
+      "p_hat": 0.9626,
+      "p_true": 0.9563526053896744,
+      "covered": false,
+      "z": 2.162199465064182,
+      "n": 5000,
+      "pvalue": 0.02921599211411225
+    },
+    {
+      "where": "examples.die.freq_final",
+      "p_hat": 0.16588,
+      "p_true": 0.16666666666666666,
+      "covered": true,
+      "z": -0.6675088014400933,
+      "n": 100000,
+      "pvalue": 0.5080653078763101
+    },
+    {
+      "where": "examples.arcsine.probs.le10.mc",
+      "p_hat": 0.2103,
+      "p_true": 0.20631336927101535,
+      "covered": true,
+      "z": 0.9851850021410572,
+      "n": 10000,
+      "pvalue": 0.32293154803973567
+    },
+    {
+      "where": "examples.arcsine.probs.mid.mc",
+      "p_hat": 0.1278,
+      "p_true": 0.1293568718343308,
+      "covered": true,
+      "z": -0.46391457929497865,
+      "n": 10000,
+      "pvalue": 0.6548977850135301
+    },
+    {
+      "where": "examples.arcsine.probs.ge90.mc",
+      "p_hat": 0.2042,
+      "p_true": 0.20631336927101535,
+      "covered": true,
+      "z": -0.5222604879485255,
+      "n": 10000,
+      "pvalue": 0.6124328030541246
+    },
+    {
+      "where": "examples.after_hhh",
+      "p_hat": 0.49953957641029745,
+      "p_true": 0.5,
+      "covered": true,
+      "z": -0.3254188464603624,
+      "n": 124885,
+      "pvalue": 0.7470065826364666
+    },
+    {
+      "where": "gc.gc.unif.0.tail",
+      "p_hat": 0.0955,
+      "p_true": 0.1,
+      "covered": true,
+      "z": -0.6708203932499375,
+      "n": 2000,
+      "pvalue": 0.526390586917405
+    },
+    {
+      "where": "gc.gc.unif.1.tail",
+      "p_hat": 0.1055,
+      "p_true": 0.1,
+      "covered": true,
+      "z": 0.8198915917499214,
+      "n": 2000,
+      "pvalue": 0.41217678184685164
+    },
+    {
+      "where": "gc.gc.unif.2.tail",
+      "p_hat": 0.1035,
+      "p_true": 0.1,
+      "covered": true,
+      "z": 0.5217491947499493,
+      "n": 2000,
+      "pvalue": 0.601762106960086
+    },
+    {
+      "where": "gc.gc.unif.3.tail",
+      "p_hat": 0.118,
+      "p_true": 0.1,
+      "covered": false,
+      "z": 2.6832815729997455,
+      "n": 2000,
+      "pvalue": 0.009026759800701048
+    },
+    {
+      "where": "gc.gc.unif.4.tail",
+      "p_hat": 0.1105,
+      "p_true": 0.1,
+      "covered": true,
+      "z": 1.5652475842498519,
+      "n": 2000,
+      "pvalue": 0.11753505367280603
+    },
+    {
+      "where": "gc.gc.unif.5.tail",
+      "p_hat": 0.108,
+      "p_true": 0.1,
+      "covered": true,
+      "z": 1.1925695879998868,
+      "n": 2000,
+      "pvalue": 0.23296713718078582
+    },
+    {
+      "where": "gc.gc.unif.6.tail",
+      "p_hat": 0.0925,
+      "p_true": 0.1,
+      "covered": true,
+      "z": -1.1180339887498958,
+      "n": 2000,
+      "pvalue": 0.2797073147234693
+    },
+    {
+      "where": "gc.gc.exp.0.tail",
+      "p_hat": 0.0945,
+      "p_true": 0.1,
+      "covered": true,
+      "z": -0.8198915917499235,
+      "n": 2000,
+      "pvalue": 0.4338350125400239
+    },
+    {
+      "where": "gc.gc.exp.1.tail",
+      "p_hat": 0.0915,
+      "p_true": 0.1,
+      "covered": true,
+      "z": -1.2671051872498817,
+      "n": 2000,
+      "pvalue": 0.21862755596922995
+    },
+    {
+      "where": "gc.gc.exp.2.tail",
+      "p_hat": 0.1005,
+      "p_true": 0.1,
+      "covered": true,
+      "z": 0.07453559924999305,
+      "n": 2000,
+      "pvalue": 0.9405707492008929
+    },
+    {
+      "where": "gc.gc.exp.3.tail",
+      "p_hat": 0.0945,
+      "p_true": 0.1,
+      "covered": true,
+      "z": -0.8198915917499235,
+      "n": 2000,
+      "pvalue": 0.4338350125400239
+    },
+    {
+      "where": "gc.gc.exp.4.tail",
+      "p_hat": 0.1105,
+      "p_true": 0.1,
+      "covered": true,
+      "z": 1.5652475842498519,
+      "n": 2000,
+      "pvalue": 0.11753505367280603
+    },
+    {
+      "where": "gc.gc.exp.5.tail",
+      "p_hat": 0.101,
+      "p_true": 0.1,
+      "covered": true,
+      "z": 0.1490711984999861,
+      "n": 2000,
+      "pvalue": 0.8814707108764697
+    },
+    {
+      "where": "gc.gc.exp.6.tail",
+      "p_hat": 0.108,
+      "p_true": 0.1,
+      "covered": true,
+      "z": 1.1925695879998868,
+      "n": 2000,
+      "pvalue": 0.23296713718078582
+    },
+    {
+      "where": "gc.gc.norm.0.tail",
+      "p_hat": 0.103,
+      "p_true": 0.1,
+      "covered": true,
+      "z": 0.4472135954999562,
+      "n": 2000,
+      "pvalue": 0.6546470735354339
+    },
+    {
+      "where": "gc.gc.norm.1.tail",
+      "p_hat": 0.092,
+      "p_true": 0.1,
+      "covered": true,
+      "z": -1.1925695879998888,
+      "n": 2000,
+      "pvalue": 0.24785374342806127
+    },
+    {
+      "where": "gc.gc.norm.2.tail",
+      "p_hat": 0.1055,
+      "p_true": 0.1,
+      "covered": true,
+      "z": 0.8198915917499214,
+      "n": 2000,
+      "pvalue": 0.41217678184685164
+    },
+    {
+      "where": "gc.gc.norm.3.tail",
+      "p_hat": 0.1105,
+      "p_true": 0.1,
+      "covered": true,
+      "z": 1.5652475842498519,
+      "n": 2000,
+      "pvalue": 0.11753505367280603
+    },
+    {
+      "where": "gc.gc.norm.4.tail",
+      "p_hat": 0.1035,
+      "p_true": 0.1,
+      "covered": true,
+      "z": 0.5217491947499493,
+      "n": 2000,
+      "pvalue": 0.601762106960086
+    },
+    {
+      "where": "gc.gc.norm.5.tail",
+      "p_hat": 0.094,
+      "p_true": 0.1,
+      "covered": true,
+      "z": -0.8944271909999166,
+      "n": 2000,
+      "pvalue": 0.39132474991264626
+    },
+    {
+      "where": "gc.gc.norm.6.tail",
+      "p_hat": 0.099,
+      "p_true": 0.1,
+      "covered": true,
+      "z": -0.1490711984999861,
+      "n": 2000,
+      "pvalue": 0.9109957470416845
+    },
+    {
+      "where": "ml.max_mc.check",
+      "p_hat": 0.9574,
+      "p_true": 0.9571591663425211,
+      "covered": true,
+      "z": 0.16819424859499416,
+      "n": 20000,
+      "pvalue": 0.8889077585517234
+    },
+    {
+      "where": "modes.coins.rows.0.pointwise",
+      "p_hat": 0.7553,
+      "p_true": 0.7539062499999998,
+      "covered": true,
+      "z": 0.32357571274505903,
+      "n": 10000,
+      "pvalue": 0.7539677114930278
+    },
+    {
+      "where": "modes.coins.rows.1.pointwise",
+      "p_hat": 0.5919,
+      "p_true": 0.584664711728692,
+      "covered": true,
+      "z": 1.4682600498718894,
+      "n": 10000,
+      "pvalue": 0.14398638140287545
+    },
+    {
+      "where": "modes.coins.rows.2.pointwise",
+      "p_hat": 0.2708,
+      "p_true": 0.27125302407383445,
+      "covered": true,
+      "z": -0.10189329440940192,
+      "n": 10000,
+      "pvalue": 0.9283139292808066
+    },
+    {
+      "where": "modes.coins.rows.3.pointwise",
+      "p_hat": 0.0739,
+      "p_true": 0.07331195259884674,
+      "covered": true,
+      "z": 0.22560990408569398,
+      "n": 10000,
+      "pvalue": 0.8179303302010237
+    },
+    {
+      "where": "modes.coins.rows.4.pointwise",
+      "p_hat": 0.0021,
+      "p_true": 0.0013917415944220872,
+      "covered": true,
+      "z": 1.8998305072607338,
+      "n": 10000,
+      "pvalue": 0.07847027198887124
+    },
+    {
+      "where": "modes.coins.rows.5.pointwise",
+      "p_hat": 0.0,
+      "p_true": 3.798843650139201e-08,
+      "covered": true,
+      "z": -0.019490622859342742,
+      "n": 10000,
+      "pvalue": 1.0
+    },
+    {
+      "where": "modes.ce1.window_hit",
+      "p_hat": 0.4987,
+      "p_true": 0.5005,
+      "covered": true,
+      "z": -0.3600001800001286,
+      "n": 10000,
+      "pvalue": 0.7188623858239594
+    },
+    {
+      "where": "modes.ce3.rows.0.zero_after",
+      "p_hat": 0.89856,
+      "p_true": 0.9,
+      "covered": true,
+      "z": -1.5178932768808189,
+      "n": 100000,
+      "pvalue": 0.12904127582477876
+    },
+    {
+      "where": "modes.ce3.rows.1.zero_after",
+      "p_hat": 0.98955,
+      "p_true": 0.99,
+      "covered": true,
+      "z": -1.4301938838682302,
+      "n": 100000,
+      "pvalue": 0.15264107156742418
+    },
+    {
+      "where": "modes.ce3.rows.2.zero_after",
+      "p_hat": 0.9989,
+      "p_true": 0.999,
+      "covered": true,
+      "z": -1.000500375312663,
+      "n": 100000,
+      "pvalue": 0.3166660688060601
+    },
+    {
+      "where": "problems.K2.check",
+      "p_hat": 0.49675,
+      "p_true": 0.5,
+      "covered": true,
+      "z": -0.9192388155425048,
+      "n": 20000,
+      "pvalue": 0.3616807553234432
+    }
+  ],
+  "_env": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39",
+    "seed": 20261210
+  }
+}
