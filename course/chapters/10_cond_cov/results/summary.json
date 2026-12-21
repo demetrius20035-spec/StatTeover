@@ -1,0 +1,251 @@
+{
+  "n_z_checks": 29,
+  "n_z_outside": 0,
+  "z_outside": [],
+  "expected_z_outside": 1.4500000000000002,
+  "pvalue_excess_z": 1.0,
+  "max_abs_z_moments": 1.8958751938573901,
+  "max_abs_z_where": "normal.partial.2.fisher_z",
+  "z_checks": [
+    {
+      "where": "causal.confounder.0.naive.mc_mean",
+      "z": -0.5336198791574922
+    },
+    {
+      "where": "causal.confounder.0.adjusted.mc_mean",
+      "z": -1.0440262401538432
+    },
+    {
+      "where": "causal.confounder.1.naive.mc_mean",
+      "z": 0.87958360833718
+    },
+    {
+      "where": "causal.confounder.1.adjusted.mc_mean",
+      "z": 0.3977576259537758
+    },
+    {
+      "where": "causal.collider.fisher_z",
+      "z": 0.5495734733484123
+    },
+    {
+      "where": "causal.simpson_cont.slope_z",
+      "z": -0.09319580993467667
+    },
+    {
+      "where": "examples.regression_to_mean.top_Y.mc_mean",
+      "z": 0.19054299476633396
+    },
+    {
+      "where": "examples.regression_to_mean.bot_Y.mc_mean",
+      "z": -1.1371996898640322
+    },
+    {
+      "where": "normal.conditional.a_z",
+      "z": 1.1810855721352873
+    },
+    {
+      "where": "normal.conditional.b1_z",
+      "z": -1.183524840776707
+    },
+    {
+      "where": "normal.conditional.b2_z",
+      "z": 1.6393914729848278
+    },
+    {
+      "where": "normal.conditional.cvar_z",
+      "z": -0.9260517914344101
+    },
+    {
+      "where": "normal.ranks.rows.0.tau_check.mc_mean",
+      "z": -0.9721070045260446
+    },
+    {
+      "where": "normal.ranks.rows.0.rs_check.mc_mean",
+      "z": -1.053793753473947
+    },
+    {
+      "where": "normal.ranks.rows.1.tau_check.mc_mean",
+      "z": 0.348085203890721
+    },
+    {
+      "where": "normal.ranks.rows.1.rs_check.mc_mean",
+      "z": 0.5175444723155467
+    },
+    {
+      "where": "normal.ranks.rows.2.tau_check.mc_mean",
+      "z": 0.8905722036801433
+    },
+    {
+      "where": "normal.ranks.rows.2.rs_check.mc_mean",
+      "z": 0.7953590205830464
+    },
+    {
+      "where": "normal.ranks.rows.3.tau_check.mc_mean",
+      "z": -0.06060848595353027
+    },
+    {
+      "where": "normal.ranks.rows.3.rs_check.mc_mean",
+      "z": -0.3637153007624956
+    },
+    {
+      "where": "normal.fisher.rows.0.skew_z",
+      "z": 0.0251074600983357
+    },
+    {
+      "where": "normal.fisher.rows.1.skew_z",
+      "z": 0.022017072750862506
+    },
+    {
+      "where": "normal.fisher.rows.2.skew_z",
+      "z": 0.004418411794897811
+    },
+    {
+      "where": "normal.partial.0.fisher_z",
+      "z": -1.6953074863710729
+    },
+    {
+      "where": "normal.partial.1.fisher_z",
+      "z": 1.8727050903027473
+    },
+    {
+      "where": "normal.partial.2.fisher_z",
+      "z": -1.8958751938573901
+    },
+    {
+      "where": "normal.partial.3.fisher_z",
+      "z": 1.143414680884549
+    },
+    {
+      "where": "normal.partial.4.fisher_z",
+      "z": -0.23970308199788537
+    },
+    {
+      "where": "problems.Z2.mc_mean",
+      "z": -0.7474101244866191
+    }
+  ],
+  "pvalue_excess_misses": 1.0,
+  "n_mc_checks": 12,
+  "n_not_covered": 0,
+  "not_covered": [],
+  "expected_not_covered": 0.6000000000000001,
+  "max_abs_z": 1.9466570535691514,
+  "checks": [
+    {
+      "where": "causal.spurious.rows.0.reject_diff",
+      "p_hat": 0.053,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 0.6155870112510916,
+      "n": 2000,
+      "pvalue": 0.5378945331660006
+    },
+    {
+      "where": "causal.spurious.rows.1.reject_diff",
+      "p_hat": 0.0495,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -0.1025978352085155,
+      "n": 2000,
+      "pvalue": 0.9591035698665289
+    },
+    {
+      "where": "causal.spurious.rows.2.reject_diff",
+      "p_hat": 0.0425,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -1.538967528127731,
+      "n": 2000,
+      "pvalue": 0.13646423457678575
+    },
+    {
+      "where": "causal.spurious.rows.3.reject_diff",
+      "p_hat": 0.044,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -1.231174022502186,
+      "n": 2000,
+      "pvalue": 0.23777488719060375
+    },
+    {
+      "where": "dependence.power.rows.indep.level_pearson",
+      "p_hat": 0.04,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -0.45883146774112366,
+      "n": 100,
+      "pvalue": 0.819982172729569
+    },
+    {
+      "where": "dependence.power.rows.indep.level_dcor",
+      "p_hat": 0.06,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 0.4588314677411233,
+      "n": 100,
+      "pvalue": 0.6418395311598741
+    },
+    {
+      "where": "examples.regression_to_mean.stay",
+      "p_hat": 0.46834018349730183,
+      "p_true": 0.4677897791911245,
+      "covered": true,
+      "z": 0.34797688703378893,
+      "n": 99511,
+      "pvalue": 0.7291527153852941
+    },
+    {
+      "where": "normal.sign_flip.both",
+      "p_hat": 0.31809,
+      "p_true": 0.31731050786291415,
+      "covered": true,
+      "z": 0.5296121044522052,
+      "n": 100000,
+      "pvalue": 0.596142912690081
+    },
+    {
+      "where": "normal.sign_flip.sum_zero",
+      "p_hat": 0.4978,
+      "p_true": 0.5,
+      "covered": true,
+      "z": -1.391402170474074,
+      "n": 100000,
+      "pvalue": 0.16506368186990647
+    },
+    {
+      "where": "normal.fisher.rows.0.cov_fisher",
+      "p_hat": 0.9503,
+      "p_true": 0.95,
+      "covered": true,
+      "z": 0.19466570535696556,
+      "n": 20000,
+      "pvalue": 0.8583798188002081
+    },
+    {
+      "where": "normal.fisher.rows.1.cov_fisher",
+      "p_hat": 0.95185,
+      "p_true": 0.95,
+      "covered": true,
+      "z": 1.200438516367654,
+      "n": 20000,
+      "pvalue": 0.23629971791999282
+    },
+    {
+      "where": "normal.fisher.rows.2.cov_fisher",
+      "p_hat": 0.953,
+      "p_true": 0.95,
+      "covered": true,
+      "z": 1.9466570535691514,
+      "n": 20000,
+      "pvalue": 0.05156395898258456
+    }
+  ],
+  "_env": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39",
+    "seed": 20261210
+  }
+}
