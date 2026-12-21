@@ -1,0 +1,73 @@
+{
+  "random_dists": {
+    "n": 300,
+    "max_rho2_over_eta2": 1.0
+  },
+  "x_sq": {
+    "cov": {
+      "num": 0,
+      "den": 1,
+      "float": 0.0
+    },
+    "P_Y0": {
+      "num": 1,
+      "den": 3,
+      "float": 0.3333333333333333
+    },
+    "P_Y0_given_X0": {
+      "num": 1,
+      "den": 1,
+      "float": 1.0
+    }
+  },
+  "symmetric": {
+    "cov_uniform": {
+      "num": 0,
+      "den": 1,
+      "float": 0.0
+    },
+    "cov_arcsine": {
+      "num": 0,
+      "den": 1,
+      "float": 0.0
+    },
+    "cov_arcsine_quad": -1.7958690090580376e-11,
+    "var_f_arcsine": {
+      "num": 1,
+      "den": 8,
+      "float": 0.125
+    },
+    "Ef_arcsine": {
+      "num": 1,
+      "den": 2,
+      "float": 0.5
+    }
+  },
+  "checked": {
+    "tower": 300,
+    "total_variance": 300,
+    "total_covariance": 300,
+    "best_predictor": 300,
+    "orthogonality": 300,
+    "rho2_le_eta2": 289,
+    "linear_mse": 289,
+    "linear_ge_best": 289,
+    "rho_pm1_linear": 50,
+    "uncorrelated_dependent": 1,
+    "symmetric_cov_zero_uniform": 1,
+    "symmetric_cov_zero_arcsine": 1,
+    "symmetric_cov_quad": 1,
+    "f_preserves_arcsine_var": 1
+  },
+  "violations": {},
+  "total_checked": 2422,
+  "total_violations": 0,
+  "_env": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39",
+    "seed": 20261210
+  }
+}
