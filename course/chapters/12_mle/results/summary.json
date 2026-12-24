@@ -1,0 +1,365 @@
+{
+  "n_z_checks": 24,
+  "n_z_outside": 4,
+  "z_outside": [
+    {
+      "where": "asymptotics.poisson.rows.2.est.var",
+      "z": -2.6439778500329827
+    },
+    {
+      "where": "misspec.neyman_scott.rows.0.var",
+      "z": -3.1732436230415044
+    },
+    {
+      "where": "misspec.neyman_scott.rows.0.mc_mean",
+      "z": -2.1850103130778162
+    },
+    {
+      "where": "misspec.neyman_scott.rows.1.mc_mean",
+      "z": -2.413151592934335
+    }
+  ],
+  "expected_z_outside": 1.2000000000000002,
+  "pvalue_excess_z": 0.029782496908445998,
+  "max_abs_z_moments": 3.1732436230415044,
+  "max_abs_z_where": "misspec.neyman_scott.rows.0.var",
+  "z_checks": [
+    {
+      "where": "asymptotics.exponential.rows.0.est.var",
+      "z": -1.5648455829428571
+    },
+    {
+      "where": "asymptotics.exponential.rows.0.est.mc_mean",
+      "z": 0.13630339366429658
+    },
+    {
+      "where": "asymptotics.exponential.rows.1.est.var",
+      "z": 0.22761147130512852
+    },
+    {
+      "where": "asymptotics.exponential.rows.1.est.mc_mean",
+      "z": -0.01721553746811825
+    },
+    {
+      "where": "asymptotics.exponential.rows.2.est.var",
+      "z": 0.8159518225283555
+    },
+    {
+      "where": "asymptotics.exponential.rows.2.est.mc_mean",
+      "z": 0.7356455525984632
+    },
+    {
+      "where": "asymptotics.poisson.rows.0.est.var",
+      "z": -1.3908698931845067
+    },
+    {
+      "where": "asymptotics.poisson.rows.0.est.mc_mean",
+      "z": -0.43024843942934865
+    },
+    {
+      "where": "asymptotics.poisson.rows.1.est.var",
+      "z": -0.6399607348135078
+    },
+    {
+      "where": "asymptotics.poisson.rows.1.est.mc_mean",
+      "z": 0.7998403866944045
+    },
+    {
+      "where": "asymptotics.poisson.rows.2.est.var",
+      "z": -2.6439778500329827
+    },
+    {
+      "where": "asymptotics.poisson.rows.2.est.mc_mean",
+      "z": 0.7080660010078049
+    },
+    {
+      "where": "asymptotics.normal_var.rows.0.est.var",
+      "z": 1.3374449495585476
+    },
+    {
+      "where": "asymptotics.normal_var.rows.0.est.mc_mean",
+      "z": 0.06302758501263725
+    },
+    {
+      "where": "asymptotics.normal_var.rows.1.est.var",
+      "z": 0.12221171202399793
+    },
+    {
+      "where": "asymptotics.normal_var.rows.1.est.mc_mean",
+      "z": -0.9051021426696878
+    },
+    {
+      "where": "asymptotics.normal_var.rows.2.est.var",
+      "z": 0.3385756885956017
+    },
+    {
+      "where": "asymptotics.normal_var.rows.2.est.mc_mean",
+      "z": 0.5928696222725741
+    },
+    {
+      "where": "misspec.neyman_scott.rows.0.var",
+      "z": -3.1732436230415044
+    },
+    {
+      "where": "misspec.neyman_scott.rows.0.mc_mean",
+      "z": -2.1850103130778162
+    },
+    {
+      "where": "misspec.neyman_scott.rows.1.var",
+      "z": -0.830611557104781
+    },
+    {
+      "where": "misspec.neyman_scott.rows.1.mc_mean",
+      "z": -2.413151592934335
+    },
+    {
+      "where": "misspec.neyman_scott.rows.2.var",
+      "z": -0.424914035216613
+    },
+    {
+      "where": "misspec.neyman_scott.rows.2.mc_mean",
+      "z": 1.2341640977720894
+    }
+  ],
+  "pvalue_excess_misses": 1.0,
+  "n_mc_checks": 25,
+  "n_not_covered": 0,
+  "not_covered": [],
+  "expected_not_covered": 1.25,
+  "max_abs_z": 1.8576355431277758,
+  "checks": [
+    {
+      "where": "asymptotics.exponential.rows.0.cover_wald",
+      "p_hat": 0.9549,
+      "p_true": 0.9528123853438384,
+      "covered": true,
+      "z": 1.3923474571453225,
+      "n": 20000,
+      "pvalue": 0.16637443685669095
+    },
+    {
+      "where": "asymptotics.exponential.rows.0.cover_lr",
+      "p_hat": 0.94965,
+      "p_true": 0.9490451178062441,
+      "covered": true,
+      "z": 0.3889998800025718,
+      "n": 20000,
+      "pvalue": 0.7115414678826122
+    },
+    {
+      "where": "asymptotics.exponential.rows.0.cover_wald_mean",
+      "p_hat": 0.92655,
+      "p_true": 0.9255530723710751,
+      "covered": true,
+      "z": 0.5370992883627709,
+      "n": 20000,
+      "pvalue": 0.5993955594214301
+    },
+    {
+      "where": "asymptotics.exponential.rows.1.cover_wald",
+      "p_hat": 0.9513,
+      "p_true": 0.9506094265222199,
+      "covered": true,
+      "z": 0.45071478008135146,
+      "n": 20000,
+      "pvalue": 0.6713754789560822
+    },
+    {
+      "where": "asymptotics.exponential.rows.1.cover_lr",
+      "p_hat": 0.9498,
+      "p_true": 0.9498090627242944,
+      "covered": true,
+      "z": -0.0058700656511552,
+      "n": 20000,
+      "pvalue": 0.9870805746897257
+    },
+    {
+      "where": "asymptotics.exponential.rows.1.cover_wald_mean",
+      "p_hat": 0.94435,
+      "p_true": 0.9449993558817485,
+      "covered": true,
+      "z": -0.40280804185928465,
+      "n": 20000,
+      "pvalue": 0.6867784045482492
+    },
+    {
+      "where": "asymptotics.exponential.rows.2.cover_wald",
+      "p_hat": 0.9485,
+      "p_true": 0.9501235839545484,
+      "covered": true,
+      "z": -1.0547561828991445,
+      "n": 20000,
+      "pvalue": 0.29109053728893675
+    },
+    {
+      "where": "asymptotics.exponential.rows.2.cover_lr",
+      "p_hat": 0.94825,
+      "p_true": 0.9499618157141931,
+      "covered": true,
+      "z": -1.1103711289773122,
+      "n": 20000,
+      "pvalue": 0.2701131567224426
+    },
+    {
+      "where": "asymptotics.exponential.rows.2.cover_wald_mean",
+      "p_hat": 0.94685,
+      "p_true": 0.9489975392654153,
+      "covered": true,
+      "z": -1.3804732729360694,
+      "n": 20000,
+      "pvalue": 0.16694701444367346
+    },
+    {
+      "where": "asymptotics.poisson.rows.0.cover_wald",
+      "p_hat": 0.9497,
+      "p_true": 0.9489221434773555,
+      "covered": true,
+      "z": 0.4996695372169549,
+      "n": 20000,
+      "pvalue": 0.6299644661764923
+    },
+    {
+      "where": "asymptotics.poisson.rows.0.cover_lr",
+      "p_hat": 0.94935,
+      "p_true": 0.9474540738899349,
+      "covered": true,
+      "z": 1.2016771310515535,
+      "n": 20000,
+      "pvalue": 0.23465470323359192
+    },
+    {
+      "where": "asymptotics.poisson.rows.0.cover_score",
+      "p_hat": 0.957,
+      "p_true": 0.9550630372348451,
+      "covered": true,
+      "z": 1.322264668505599,
+      "n": 20000,
+      "pvalue": 0.18881905867686802
+    },
+    {
+      "where": "asymptotics.poisson.rows.1.cover_wald",
+      "p_hat": 0.9501,
+      "p_true": 0.9497536357241663,
+      "covered": true,
+      "z": 0.22422822885198268,
+      "n": 20000,
+      "pvalue": 0.8459988729027001
+    },
+    {
+      "where": "asymptotics.poisson.rows.1.cover_lr",
+      "p_hat": 0.95075,
+      "p_true": 0.9504083465203994,
+      "covered": true,
+      "z": 0.22255708829885024,
+      "n": 20000,
+      "pvalue": 0.8450519842908955
+    },
+    {
+      "where": "asymptotics.poisson.rows.1.cover_score",
+      "p_hat": 0.9477,
+      "p_true": 0.9470033237418354,
+      "covered": true,
+      "z": 0.4397905975444063,
+      "n": 20000,
+      "pvalue": 0.6700462901044418
+    },
+    {
+      "where": "asymptotics.poisson.rows.2.cover_wald",
+      "p_hat": 0.95275,
+      "p_true": 0.9501541098411297,
+      "covered": true,
+      "z": 1.686901040747661,
+      "n": 20000,
+      "pvalue": 0.09422843080314863
+    },
+    {
+      "where": "asymptotics.poisson.rows.2.cover_lr",
+      "p_hat": 0.95265,
+      "p_true": 0.9502848444055807,
+      "covered": true,
+      "z": 1.5388752377597812,
+      "n": 20000,
+      "pvalue": 0.12623869834698376
+    },
+    {
+      "where": "asymptotics.poisson.rows.2.cover_score",
+      "p_hat": 0.9515,
+      "p_true": 0.9487722518392772,
+      "covered": true,
+      "z": 1.749788867725881,
+      "n": 20000,
+      "pvalue": 0.08045507480795852
+    },
+    {
+      "where": "examples.censoring.d",
+      "p_hat": 0.549747,
+      "p_true": 0.5506710358827784,
+      "covered": true,
+      "z": -1.8576355431277758,
+      "n": 1000000,
+      "pvalue": 0.06323110254678477
+    },
+    {
+      "where": "misspec.poisson_nb.rows.0.cover_naive",
+      "p_hat": 0.78615,
+      "p_true": 0.7857485880612518,
+      "covered": true,
+      "z": 0.13835715779883986,
+      "n": 20000,
+      "pvalue": 0.897157577875598
+    },
+    {
+      "where": "misspec.poisson_nb.rows.1.cover_naive",
+      "p_hat": 0.7857,
+      "p_true": 0.7846306252443498,
+      "covered": true,
+      "z": 0.3678919832747673,
+      "n": 20000,
+      "pvalue": 0.71793476369583
+    },
+    {
+      "where": "misspec.poisson_nb.rows.2.cover_naive",
+      "p_hat": 0.78475,
+      "p_true": 0.7853281680096463,
+      "covered": true,
+      "z": -0.19913882365215446,
+      "n": 20000,
+      "pvalue": 0.8430076892560994
+    },
+    {
+      "where": "misspec.exp_gamma.rows.0.cover_naive",
+      "p_hat": 0.99265,
+      "p_true": 0.9932179290763451,
+      "covered": true,
+      "z": -0.9786010172143607,
+      "n": 20000,
+      "pvalue": 0.32162332387417863
+    },
+    {
+      "where": "misspec.exp_gamma.rows.1.cover_naive",
+      "p_hat": 0.994,
+      "p_true": 0.9941841647560783,
+      "covered": true,
+      "z": -0.34251693710113534,
+      "n": 20000,
+      "pvalue": 0.7098606272688297
+    },
+    {
+      "where": "misspec.exp_gamma.rows.2.cover_naive",
+      "p_hat": 0.9945,
+      "p_true": 0.9944013091663084,
+      "covered": true,
+      "z": 0.18705431407334933,
+      "n": 20000,
+      "pvalue": 0.9244444884357346
+    }
+  ],
+  "_env": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+    "seed": 20261210
+  }
+}
