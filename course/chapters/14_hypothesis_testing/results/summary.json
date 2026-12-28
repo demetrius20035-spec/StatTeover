@@ -1,0 +1,639 @@
+{
+  "n_z_checks": 2,
+  "n_z_outside": 0,
+  "z_outside": [],
+  "expected_z_outside": 0.1,
+  "pvalue_excess_z": 1.0,
+  "max_abs_z_moments": 0.5165506465533638,
+  "max_abs_z_where": "examples.ml.fdr_bh.fdr",
+  "z_checks": [
+    {
+      "where": "examples.ml.fdr_bh.fdr",
+      "z": 0.5165506465533638
+    },
+    {
+      "where": "multiple.procedures.indep.bh.fdr",
+      "z": -0.1989116046758588
+    }
+  ],
+  "pvalue_excess_misses": 0.626525672616233,
+  "n_mc_checks": 64,
+  "n_not_covered": 3,
+  "not_covered": [
+    {
+      "where": "multiple.sequential.K_looks.rows.0.mc",
+      "p_hat": 0.053,
+      "p_true": 0.05000000001071059,
+      "covered": false,
+      "z": 2.752988796338688,
+      "n": 40000,
+      "pvalue": 0.006328032109675537
+    },
+    {
+      "where": "theory.pvalue.alt.P_le_05",
+      "p_hat": 0.35935,
+      "p_true": 0.3526080824447023,
+      "covered": false,
+      "z": 1.9955778149277115,
+      "n": 20000,
+      "pvalue": 0.04652591553950863
+    },
+    {
+      "where": "theory.perm.size_mc",
+      "p_hat": 0.04605,
+      "p_true": 0.049783549783549784,
+      "covered": false,
+      "z": -2.4276313759005115,
+      "n": 20000,
+      "pvalue": 0.014747051095856762
+    }
+  ],
+  "expected_not_covered": 3.2,
+  "max_abs_z": 2.752988796338688,
+  "checks": [
+    {
+      "where": "examples.tea.power.0.mc8",
+      "p_hat": 0.01425,
+      "p_true": 0.014285714285714287,
+      "covered": true,
+      "z": -0.04256282653793835,
+      "n": 20000,
+      "pvalue": 1.0
+    },
+    {
+      "where": "examples.tea.power.0.mc12",
+      "p_hat": 0.03915,
+      "p_true": 0.04004329004329004,
+      "covered": true,
+      "z": -0.644342518737369,
+      "n": 20000,
+      "pvalue": 0.5397609958204412
+    },
+    {
+      "where": "examples.tea.power.1.mc8",
+      "p_hat": 0.14095,
+      "p_true": 0.14069826528608567,
+      "covered": true,
+      "z": 0.10238607404907552,
+      "n": 20000,
+      "pvalue": 0.9190093446827591
+    },
+    {
+      "where": "examples.tea.power.2.mc8",
+      "p_hat": 0.4897,
+      "p_true": 0.48883124076802337,
+      "covered": true,
+      "z": 0.2457835439704818,
+      "n": 20000,
+      "pvalue": 0.8099620002083243
+    },
+    {
+      "where": "examples.tea.power.3.mc8",
+      "p_hat": 0.83375,
+      "p_true": 0.8303737250723359,
+      "covered": true,
+      "z": 1.272241153654058,
+      "n": 20000,
+      "pvalue": 0.20681917054220586
+    },
+    {
+      "where": "examples.ab.peek.aa.final_mc",
+      "p_hat": 0.0519,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 1.2328828005937946,
+      "n": 20000,
+      "pvalue": 0.21759623139742718
+    },
+    {
+      "where": "examples.ar1.rows.0.zknown_mc",
+      "p_hat": 0.0504,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 0.18353258709644832,
+      "n": 10000,
+      "pvalue": 0.854361190657418
+    },
+    {
+      "where": "examples.ar1.rows.1.zknown_mc",
+      "p_hat": 0.1498,
+      "p_true": 0.14969858583762996,
+      "covered": true,
+      "z": 0.028425185558100467,
+      "n": 10000,
+      "pvalue": 0.9776388002292336
+    },
+    {
+      "where": "examples.ar1.rows.2.zknown_mc",
+      "p_hat": 0.2623,
+      "p_true": 0.2562175381328943,
+      "covered": true,
+      "z": 1.3933236252510128,
+      "n": 10000,
+      "pvalue": 0.16577305251014807
+    },
+    {
+      "where": "examples.ar1.rows.3.zknown_mc",
+      "p_hat": 0.4048,
+      "p_true": 0.4070711142410921,
+      "covered": true,
+      "z": -0.4622772630909017,
+      "n": 10000,
+      "pvalue": 0.6469785055418333
+    },
+    {
+      "where": "examples.ar1.rows.4.zknown_mc",
+      "p_hat": 0.6491,
+      "p_true": 0.6450210166251732,
+      "covered": true,
+      "z": 0.8524397280554885,
+      "n": 10000,
+      "pvalue": 0.3973493852474398
+    },
+    {
+      "where": "examples.logistic.rows.0.sign.mc",
+      "p_hat": 0.0155,
+      "p_true": 0.019210815429687486,
+      "covered": true,
+      "z": -1.7097736338210023,
+      "n": 4000,
+      "pvalue": 0.09444292244096786
+    },
+    {
+      "where": "examples.logistic.rows.0.sign.mc_iid",
+      "p_hat": 0.01875,
+      "p_true": 0.019210815429687486,
+      "covered": true,
+      "z": -0.21232262468088173,
+      "n": 4000,
+      "pvalue": 0.9082152365693579
+    },
+    {
+      "where": "examples.logistic.rows.1.sign.mc",
+      "p_hat": 0.046,
+      "p_true": 0.04438416098714976,
+      "covered": true,
+      "z": 0.4962178790972401,
+      "n": 4000,
+      "pvalue": 0.6176280720282908
+    },
+    {
+      "where": "examples.logistic.rows.1.sign.mc_iid",
+      "p_hat": 0.04175,
+      "p_true": 0.04438416098714976,
+      "covered": true,
+      "z": -0.8089405985677165,
+      "n": 4000,
+      "pvalue": 0.44258725569958735
+    },
+    {
+      "where": "examples.logistic.rows.2.sign.mc",
+      "p_hat": 0.04875,
+      "p_true": 0.04387529358701526,
+      "covered": true,
+      "z": 1.5052587913679645,
+      "n": 4000,
+      "pvalue": 0.13217862663991498
+    },
+    {
+      "where": "examples.logistic.rows.2.sign.mc_iid",
+      "p_hat": 0.04425,
+      "p_true": 0.04387529358701526,
+      "covered": true,
+      "z": 0.11570545475822465,
+      "n": 4000,
+      "pvalue": 0.9077785939003051
+    },
+    {
+      "where": "examples.logistic.rows.3.sign.mc",
+      "p_hat": 0.053,
+      "p_true": 0.04876279961409683,
+      "covered": true,
+      "z": 1.2442861581434286,
+      "n": 4000,
+      "pvalue": 0.21193611274025398
+    },
+    {
+      "where": "examples.logistic.rows.3.sign.mc_iid",
+      "p_hat": 0.05075,
+      "p_true": 0.04876279961409683,
+      "covered": true,
+      "z": 0.5835565251676308,
+      "n": 4000,
+      "pvalue": 0.5568691848536065
+    },
+    {
+      "where": "examples.double_dip.split",
+      "p_hat": 0.0489,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -0.5047146145152376,
+      "n": 10000,
+      "pvalue": 0.6299809944916928
+    },
+    {
+      "where": "multiple.fwer_naive.mc_m20",
+      "p_hat": 0.64285,
+      "p_true": 0.6415140775914581,
+      "covered": true,
+      "z": 0.3939644951144331,
+      "n": 20000,
+      "pvalue": 0.6959928850548083
+    },
+    {
+      "where": "multiple.forking.mc_k5_rho05",
+      "p_hat": 0.1813,
+      "p_true": 0.18284861101727135,
+      "covered": true,
+      "z": -0.5665787057834945,
+      "n": 20000,
+      "pvalue": 0.5768879415851143
+    },
+    {
+      "where": "multiple.procedures.all_null.mc.bonferroni",
+      "p_hat": 0.0526,
+      "p_true": 0.04878246975766576,
+      "covered": true,
+      "z": 1.7721915909895491,
+      "n": 10000,
+      "pvalue": 0.07768907852535592
+    },
+    {
+      "where": "multiple.procedures.all_null.mc.holm",
+      "p_hat": 0.0526,
+      "p_true": 0.04878246975766576,
+      "covered": true,
+      "z": 1.7721915909895491,
+      "n": 10000,
+      "pvalue": 0.07768907852535592
+    },
+    {
+      "where": "multiple.procedures.all_null.mc.bh",
+      "p_hat": 0.0535,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 1.6059101370939306,
+      "n": 10000,
+      "pvalue": 0.10828819384584105
+    },
+    {
+      "where": "multiple.sequential.every.rows.0.mc",
+      "p_hat": 0.05045,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 0.2919985580353719,
+      "n": 20000,
+      "pvalue": 0.7702729505775165
+    },
+    {
+      "where": "multiple.sequential.K_looks.rows.0.mc",
+      "p_hat": 0.053,
+      "p_true": 0.05000000001071059,
+      "covered": false,
+      "z": 2.752988796338688,
+      "n": 40000,
+      "pvalue": 0.006328032109675537
+    },
+    {
+      "where": "multiple.sequential.K_looks.rows.1.mc",
+      "p_hat": 0.083625,
+      "p_true": 0.08311780337300168,
+      "covered": true,
+      "z": 0.36745363991448204,
+      "n": 40000,
+      "pvalue": 0.7104168107851321
+    },
+    {
+      "where": "multiple.sequential.K_looks.rows.2.mc",
+      "p_hat": 0.108125,
+      "p_true": 0.10725637466327043,
+      "covered": true,
+      "z": 0.5614195775929645,
+      "n": 40000,
+      "pvalue": 0.5717100204032706
+    },
+    {
+      "where": "multiple.sequential.K_looks.rows.3.mc",
+      "p_hat": 0.14075,
+      "p_true": 0.14168933262070416,
+      "covered": true,
+      "z": -0.5387143792861654,
+      "n": 40000,
+      "pvalue": 0.5957686652409143
+    },
+    {
+      "where": "multiple.sequential.K_looks.rows.4.mc",
+      "p_hat": 0.19205,
+      "p_true": 0.19335659338547095,
+      "covered": true,
+      "z": -0.6616832848454274,
+      "n": 40000,
+      "pvalue": 0.510323584276326
+    },
+    {
+      "where": "multiple.sequential.K_looks.rows.5.mc",
+      "p_hat": 0.24835,
+      "p_true": 0.24791093865806202,
+      "covered": true,
+      "z": 0.20336336299701308,
+      "n": 40000,
+      "pvalue": 0.8394165213339108
+    },
+    {
+      "where": "multiple.sequential.pocock.5.mc",
+      "p_hat": 0.04995,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -0.04588314677411367,
+      "n": 40000,
+      "pvalue": 0.9725488707620935
+    },
+    {
+      "where": "multiple.sequential.pocock.10.mc",
+      "p_hat": 0.0482,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -1.6517932838680476,
+      "n": 40000,
+      "pvalue": 0.1009195783569722
+    },
+    {
+      "where": "multiple.bayes.sim.pi5_pw8.h0_given_sig",
+      "p_hat": 0.0590220691828781,
+      "p_true": 0.058823529411764705,
+      "covered": true,
+      "z": 0.5501918822278781,
+      "n": 425163,
+      "pvalue": 0.5817926644611551
+    },
+    {
+      "where": "multiple.bayes.sim.pi5_pw8.h0_given_window",
+      "p_hat": 0.2668928013783449,
+      "p_true": 0.2682411807708492,
+      "covered": true,
+      "z": -0.4147691313806618,
+      "n": 18573,
+      "pvalue": 0.6849135683062053
+    },
+    {
+      "where": "multiple.bayes.sim.pi9_pw5.h0_given_sig",
+      "p_hat": 0.47330960854092524,
+      "p_true": 0.4736842105263158,
+      "covered": true,
+      "z": -0.2305288159733707,
+      "n": 94416,
+      "pvalue": 0.8195473818930302
+    },
+    {
+      "where": "multiple.bayes.sim.pi9_pw5.h0_given_window",
+      "p_hat": 0.7029163044337311,
+      "p_true": 0.7065794514274563,
+      "covered": true,
+      "z": -0.9049515668317653,
+      "n": 12653,
+      "pvalue": 0.3691181996197437
+    },
+    {
+      "where": "multiple.bayes.sim.pi9_pw2.h0_given_sig",
+      "p_hat": 0.6938822411864745,
+      "p_true": 0.6923076923076924,
+      "covered": true,
+      "z": 0.8715689066703772,
+      "n": 65269,
+      "pvalue": 0.38469300755906677
+    },
+    {
+      "where": "multiple.bayes.sim.pi9_pw2.h0_given_window",
+      "p_hat": 0.7806412160391369,
+      "p_true": 0.7798042729619145,
+      "covered": true,
+      "z": 0.21609489834655604,
+      "n": 11447,
+      "pvalue": 0.8391343260301254
+    },
+    {
+      "where": "theory.pvalue.z.size_05",
+      "p_hat": 0.04905,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -0.6164414002968973,
+      "n": 20000,
+      "pvalue": 0.5483640763949779
+    },
+    {
+      "where": "theory.pvalue.z.size_01",
+      "p_hat": 0.0099,
+      "p_true": 0.01,
+      "covered": true,
+      "z": -0.14213381090373942,
+      "n": 20000,
+      "pvalue": 0.9151230808593602
+    },
+    {
+      "where": "theory.pvalue.t.size_05",
+      "p_hat": 0.04945,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -0.3568871264876788,
+      "n": 20000,
+      "pvalue": 0.7333634390021786
+    },
+    {
+      "where": "theory.pvalue.t.size_01",
+      "p_hat": 0.0091,
+      "p_true": 0.01,
+      "covered": true,
+      "z": -1.2792042981336622,
+      "n": 20000,
+      "pvalue": 0.21345189165229606
+    },
+    {
+      "where": "theory.pvalue.binom.p0_05.size_05_mc",
+      "p_hat": 0.04225,
+      "p_true": 0.04138946533203125,
+      "covered": true,
+      "z": 0.6109664496994224,
+      "n": 20000,
+      "pvalue": 0.5344456632399202
+    },
+    {
+      "where": "theory.pvalue.binom.p0_03.size_05_mc",
+      "p_hat": 0.02655,
+      "p_true": 0.02478207620545841,
+      "covered": true,
+      "z": 1.6082696170644804,
+      "n": 20000,
+      "pvalue": 0.11131280729808905
+    },
+    {
+      "where": "theory.pvalue.alt.P_le_05",
+      "p_hat": 0.35935,
+      "p_true": 0.3526080824447023,
+      "covered": false,
+      "z": 1.9955778149277115,
+      "n": 20000,
+      "pvalue": 0.04652591553950863
+    },
+    {
+      "where": "theory.pvalue.alt.P_le_01",
+      "p_hat": 0.162,
+      "p_true": 0.1599595395527621,
+      "covered": true,
+      "z": 0.787205289735745,
+      "n": 20000,
+      "pvalue": 0.4290194122236691
+    },
+    {
+      "where": "theory.np.normal.mc.z_one",
+      "p_hat": 0.71705,
+      "p_true": 0.7228115956892016,
+      "covered": true,
+      "z": -1.820361711361023,
+      "n": 20000,
+      "pvalue": 0.06926183468789701
+    },
+    {
+      "where": "theory.np.normal.mc.z_two",
+      "p_hat": 0.60535,
+      "p_true": 0.6087794846454567,
+      "covered": true,
+      "z": -0.9938092755803791,
+      "n": 20000,
+      "pvalue": 0.32095429193314395
+    },
+    {
+      "where": "theory.np.normal.mc.t_one",
+      "p_hat": 0.69145,
+      "p_true": 0.6951493382443412,
+      "covered": true,
+      "z": -1.1364659081809816,
+      "n": 20000,
+      "pvalue": 0.2556833570284788
+    },
+    {
+      "where": "theory.np.normal.mc.sign",
+      "p_hat": 0.38295,
+      "p_true": 0.38414202832915323,
+      "covered": true,
+      "z": -0.3465894814857035,
+      "n": 20000,
+      "pvalue": 0.7326257325775511
+    },
+    {
+      "where": "theory.np.normal.t_size_mc",
+      "p_hat": 0.05105,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 0.6813299687491996,
+      "n": 20000,
+      "pvalue": 0.495633932620402
+    },
+    {
+      "where": "theory.power.table.1.d00.mc",
+      "p_hat": 0.05005,
+      "p_true": 0.050000000000000086,
+      "covered": true,
+      "z": 0.032444284226094876,
+      "n": 20000,
+      "pvalue": 0.9741160504875841
+    },
+    {
+      "where": "theory.power.table.1.d02.mc",
+      "p_hat": 0.1347,
+      "p_true": 0.13595628876736895,
+      "covered": true,
+      "z": -0.5183665479851022,
+      "n": 20000,
+      "pvalue": 0.6132358017234878
+    },
+    {
+      "where": "theory.power.table.1.d05.mc",
+      "p_hat": 0.5624,
+      "p_true": 0.564504418439021,
+      "covered": true,
+      "z": -0.6002353195415221,
+      "n": 20000,
+      "pvalue": 0.5491955748023158
+    },
+    {
+      "where": "theory.power.table.1.d08.mc",
+      "p_hat": 0.92515,
+      "p_true": 0.9238987553885782,
+      "covered": true,
+      "z": 0.6673430581265481,
+      "n": 20000,
+      "pvalue": 0.5135324301112254
+    },
+    {
+      "where": "theory.power.table.1.d10.mc",
+      "p_hat": 0.9892,
+      "p_true": 0.9885912947787758,
+      "covered": true,
+      "z": 0.8105791983587454,
+      "n": 20000,
+      "pvalue": 0.44373013325368316
+    },
+    {
+      "where": "theory.power.table.2.d00.mc",
+      "p_hat": 0.0501,
+      "p_true": 0.05000000000000005,
+      "covered": true,
+      "z": 0.06488856845227083,
+      "n": 20000,
+      "pvalue": 0.9482593327670596
+    },
+    {
+      "where": "theory.power.table.2.d02.mc",
+      "p_hat": 0.28775,
+      "p_true": 0.2835924146674736,
+      "covered": true,
+      "z": 1.3044540230888226,
+      "n": 20000,
+      "pvalue": 0.19289111034899392
+    },
+    {
+      "where": "theory.power.table.2.d05.mc",
+      "p_hat": 0.93465,
+      "p_true": 0.9338975812613688,
+      "covered": true,
+      "z": 0.42826866529152025,
+      "n": 20000,
+      "pvalue": 0.6798553059313295
+    },
+    {
+      "where": "theory.power.table.2.d08.mc",
+      "p_hat": 0.99995,
+      "p_true": 0.9998302862283359,
+      "covered": true,
+      "z": 1.299682960052164,
+      "n": 20000,
+      "pvalue": 0.27618818696555725
+    },
+    {
+      "where": "theory.power.table.2.d10.mc",
+      "p_hat": 1.0,
+      "p_true": 0.999999661242708,
+      "covered": true,
+      "z": 0.08231128801714234,
+      "n": 20000,
+      "pvalue": 1.0
+    },
+    {
+      "where": "theory.perm.size_mc",
+      "p_hat": 0.04605,
+      "p_true": 0.049783549783549784,
+      "covered": false,
+      "z": -2.4276313759005115,
+      "n": 20000,
+      "pvalue": 0.014747051095856762
+    }
+  ],
+  "_env": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39",
+    "seed": 20261210
+  }
+}
