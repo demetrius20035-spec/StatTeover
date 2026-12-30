@@ -1,0 +1,183 @@
+{
+  "n_z_checks": 5,
+  "n_z_outside": 0,
+  "z_outside": [],
+  "expected_z_outside": 0.25,
+  "pvalue_excess_z": 1.0,
+  "max_abs_z_moments": 1.6680758984576454,
+  "max_abs_z_where": "examples.ar1.rows.4.var_z",
+  "z_checks": [
+    {
+      "where": "examples.ar1.rows.0.var_z",
+      "z": -1.1004542715142958
+    },
+    {
+      "where": "examples.ar1.rows.1.var_z",
+      "z": -1.2734578760460278
+    },
+    {
+      "where": "examples.ar1.rows.2.var_z",
+      "z": 1.309379565403821
+    },
+    {
+      "where": "examples.ar1.rows.3.var_z",
+      "z": 0.7129825296740051
+    },
+    {
+      "where": "examples.ar1.rows.4.var_z",
+      "z": 1.6680758984576454
+    }
+  ],
+  "pvalue_excess_misses": 0.13542385973978077,
+  "n_mc_checks": 13,
+  "n_not_covered": 2,
+  "not_covered": [
+    {
+      "where": "theory.order_stats.rows.u10.mc",
+      "p_hat": 0.35545,
+      "p_true": 0.34867844010000004,
+      "covered": false,
+      "z": 2.00952515948652,
+      "n": 20000,
+      "pvalue": 0.045160691913958176
+    },
+    {
+      "where": "theory.exact_ks.dist_free.exp",
+      "p_hat": 0.04655,
+      "p_true": 0.05,
+      "covered": false,
+      "z": -2.238655611604524,
+      "n": 20000,
+      "pvalue": 0.025159886993461035
+    }
+  ],
+  "expected_not_covered": 0.65,
+  "max_abs_z": 2.238655611604524,
+  "checks": [
+    {
+      "where": "examples.pretest.normal_cond_mc",
+      "p_hat": 0.04907071026167535,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -0.5876261590220021,
+      "n": 18993,
+      "pvalue": 0.5713879792796784
+    },
+    {
+      "where": "examples.ar1.size_phi0_mc",
+      "p_hat": 0.0493,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -0.3211820274187893,
+      "n": 10000,
+      "pvalue": 0.7655342589564103
+    },
+    {
+      "where": "examples.logistic.thin_mc",
+      "p_hat": 0.04325,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -1.9587858752970333,
+      "n": 4000,
+      "pvalue": 0.05007497997089117
+    },
+    {
+      "where": "theory.order_stats.rows.u1.mc",
+      "p_hat": 0.4047,
+      "p_true": 0.4012630607616211,
+      "covered": true,
+      "z": 0.991640452669438,
+      "n": 20000,
+      "pvalue": 0.32305839136785125
+    },
+    {
+      "where": "theory.order_stats.rows.u3.mc",
+      "p_hat": 0.3245,
+      "p_true": 0.32220047360000015,
+      "covered": true,
+      "z": 0.6958885327404779,
+      "n": 20000,
+      "pvalue": 0.4864151609835995
+    },
+    {
+      "where": "theory.order_stats.rows.u10.mc",
+      "p_hat": 0.35545,
+      "p_true": 0.34867844010000004,
+      "covered": false,
+      "z": 2.00952515948652,
+      "n": 20000,
+      "pvalue": 0.045160691913958176
+    },
+    {
+      "where": "theory.exact_ks.dist_free.uniform",
+      "p_hat": 0.04745,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -1.6546584955337802,
+      "n": 20000,
+      "pvalue": 0.10129356700596229
+    },
+    {
+      "where": "theory.exact_ks.dist_free.exp",
+      "p_hat": 0.04655,
+      "p_true": 0.05,
+      "covered": false,
+      "z": -2.238655611604524,
+      "n": 20000,
+      "pvalue": 0.025159886993461035
+    },
+    {
+      "where": "theory.exact_ks.dist_free.normal",
+      "p_hat": 0.0507,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 0.4542199791661346,
+      "n": 20000,
+      "pvalue": 0.6496486842692136
+    },
+    {
+      "where": "theory.exact_ks.dplus_mc",
+      "p_hat": 0.05055,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 0.3568871264876743,
+      "n": 20000,
+      "pvalue": 0.7211585610673826
+    },
+    {
+      "where": "theory.shapiro.n3.w80.mc",
+      "p_hat": 0.1156,
+      "p_true": 0.1144982940974004,
+      "covered": true,
+      "z": 0.4893126740547056,
+      "n": 20000,
+      "pvalue": 0.6251501303900984
+    },
+    {
+      "where": "theory.shapiro.n3.w90.mc",
+      "p_hat": 0.3848,
+      "p_true": 0.38550170590259986,
+      "covered": true,
+      "z": -0.2038903327645764,
+      "n": 20000,
+      "pvalue": 0.8445085474619893
+    },
+    {
+      "where": "theory.shapiro.n3.w97.mc",
+      "p_hat": 0.6673,
+      "p_true": 0.667525940186622,
+      "covered": true,
+      "z": -0.06782589357747923,
+      "n": 20000,
+      "pvalue": 0.9461496160331181
+    }
+  ],
+  "_env": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39",
+    "seed": 20261210
+  }
+}
