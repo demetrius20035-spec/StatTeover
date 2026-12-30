@@ -28,8 +28,8 @@
       "z": 1.6680758984576454
     }
   ],
-  "pvalue_excess_misses": 0.13542385973978077,
-  "n_mc_checks": 13,
+  "pvalue_excess_misses": 0.15298556258881646,
+  "n_mc_checks": 14,
   "n_not_covered": 2,
   "not_covered": [
     {
@@ -51,7 +51,7 @@
       "pvalue": 0.025159886993461035
     }
   ],
-  "expected_not_covered": 0.65,
+  "expected_not_covered": 0.7000000000000001,
   "max_abs_z": 2.238655611604524,
   "checks": [
     {
@@ -80,6 +80,15 @@
       "z": -1.9587858752970333,
       "n": 4000,
       "pvalue": 0.05007497997089117
+    },
+    {
+      "where": "examples.innovations.res_size_mc",
+      "p_hat": 0.051,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 0.29019050004400293,
+      "n": 4000,
+      "pvalue": 0.7715970179597522
     },
     {
       "where": "theory.order_stats.rows.u1.mc",

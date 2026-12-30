@@ -302,6 +302,35 @@ chk("pit_calibrated_ok", pit["by"]["calibrated"]["ks_p"] > 0.01)
 chk("pit_miscal_detected", all(pit["by"][k]["ks_p"] < 1e-3 for k in ["overconfident", "underconfident", "biased"]))
 out["pit"] = pit
 
+# ------------------------------------------------------------------ 16.3c гауссовость инноваций AR(1)
+# Проверяем нормальность не самого ряда, а остатков подогнанной модели (МНК с константой).
+inn = {"phi": 0.9, "n": 200, "M": 4000, "rows": []}
+phi, n, Mi = inn["phi"], inn["n"], inn["M"]
+for key, gen in [("normal", lambda s: R.normal(0, 1, s)),
+                 ("t5", lambda s: R.standard_t(5, s) / math.sqrt(5 / 3)),
+                 ("laplace", lambda s: R.laplace(0, 1 / math.sqrt(2), s))]:
+    e = gen((Mi, n + 200))
+    x = np.empty_like(e)
+    x[:, 0] = e[:, 0]
+    for t in range(1, n + 200):
+        x[:, t] = phi * x[:, t - 1] + e[:, t]
+    x = x[:, 200:]  # отбрасываем разгон
+    y0, y1 = x[:, :-1], x[:, 1:]
+    m0, m1 = y0.mean(1, keepdims=True), y1.mean(1, keepdims=True)
+    ph = ((y0 - m0) * (y1 - m1)).sum(1) / ((y0 - m0) ** 2).sum(1)
+    res = (y1 - m1) - ph[:, None] * (y0 - m0)
+    p_res = stats.shapiro(res, axis=1).pvalue
+    p_raw = stats.shapiro(x, axis=1).pvalue
+    p_true = stats.shapiro(e[:, 201:], axis=1).pvalue
+    inn["rows"].append({"innov": key, "sw_residuals": float((p_res <= ALPHA).mean()),
+                        "sw_series": float((p_raw <= ALPHA).mean()),
+                        "sw_true_innov": float((p_true <= ALPHA).mean()),
+                        "phi_hat_mean": float(ph.mean())})
+inn["by"] = {r["innov"]: r for r in inn["rows"]}
+inn["res_size_mc"] = mc_check(int(round(inn["by"]["normal"]["sw_true_innov"] * Mi)), Mi, ALPHA)
+chk("innov_residual_size_ok", abs(inn["by"]["normal"]["sw_residuals"] - ALPHA) < 0.015)
+out["innovations"] = inn
+
 out["checked"] = checked
 out["violations"] = viol
 out["n_checked"] = len(checked)
