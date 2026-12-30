@@ -1,0 +1,437 @@
+{
+  "n_z_checks": 1,
+  "n_z_outside": 0,
+  "z_outside": [],
+  "expected_z_outside": 0.05,
+  "pvalue_excess_z": 1.0,
+  "max_abs_z_moments": 0.6528001000274487,
+  "max_abs_z_where": "theory.gof.mean",
+  "z_checks": [
+    {
+      "where": "theory.gof.mean",
+      "z": -0.6528001000274487
+    }
+  ],
+  "pvalue_excess_misses": 0.6404551139699828,
+  "n_mc_checks": 43,
+  "n_not_covered": 2,
+  "not_covered": [
+    {
+      "where": "theory.robust.rows.2.mc",
+      "p_hat": 0.0458,
+      "p_true": 0.05,
+      "covered": false,
+      "z": -2.725319874996812,
+      "n": 20000,
+      "pvalue": 0.006108382790817416
+    },
+    {
+      "where": "theory.paired.rows.2.paired_size_mc",
+      "p_hat": 0.05415,
+      "p_true": 0.05,
+      "covered": false,
+      "z": 2.692875590770654,
+      "n": 20000,
+      "pvalue": 0.007793357311735554
+    }
+  ],
+  "expected_not_covered": 2.15,
+  "max_abs_z": 2.725319874996812,
+  "checks": [
+    {
+      "where": "examples.logistic.thin_mc",
+      "p_hat": 0.049166666666666664,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -0.2961744388795481,
+      "n": 6000,
+      "pvalue": 0.789833298138235
+    },
+    {
+      "where": "examples.mcnemar.power_mc",
+      "p_hat": 0.4449,
+      "p_true": 0.44675060576143893,
+      "covered": true,
+      "z": -0.5264242161975166,
+      "n": 20000,
+      "pvalue": 0.6036639230466285
+    },
+    {
+      "where": "theory.t_exact.size_mc",
+      "p_hat": 0.04945,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -0.3568871264876788,
+      "n": 20000,
+      "pvalue": 0.7333634390021786
+    },
+    {
+      "where": "theory.robust.rows.0.mc",
+      "p_hat": 0.0514,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 0.9084399583322692,
+      "n": 20000,
+      "pvalue": 0.3636150111973303
+    },
+    {
+      "where": "theory.robust.rows.0.mc_left",
+      "p_hat": 0.02555,
+      "p_true": 0.025,
+      "covered": true,
+      "z": 0.49820189502362067,
+      "n": 20000,
+      "pvalue": 0.6182879110366026
+    },
+    {
+      "where": "theory.robust.rows.1.mc",
+      "p_hat": 0.0492,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -0.5191085476184415,
+      "n": 20000,
+      "pvalue": 0.6150506665158422
+    },
+    {
+      "where": "theory.robust.rows.1.mc_left",
+      "p_hat": 0.0238,
+      "p_true": 0.025,
+      "covered": true,
+      "z": -1.0869859527788115,
+      "n": 20000,
+      "pvalue": 0.28712906850399933
+    },
+    {
+      "where": "theory.robust.rows.2.mc",
+      "p_hat": 0.0458,
+      "p_true": 0.05,
+      "covered": false,
+      "z": -2.725319874996812,
+      "n": 20000,
+      "pvalue": 0.006108382790817416
+    },
+    {
+      "where": "theory.robust.rows.2.mc_left",
+      "p_hat": 0.02285,
+      "p_true": 0.025,
+      "covered": true,
+      "z": -1.947516498728707,
+      "n": 20000,
+      "pvalue": 0.05144488529308966
+    },
+    {
+      "where": "theory.robust.rows.3.mc",
+      "p_hat": 0.04905,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -0.6164414002968973,
+      "n": 20000,
+      "pvalue": 0.5483640763949779
+    },
+    {
+      "where": "theory.robust.rows.3.mc_left",
+      "p_hat": 0.02305,
+      "p_true": 0.025,
+      "covered": true,
+      "z": -1.7663521732655696,
+      "n": 20000,
+      "pvalue": 0.077334975857699
+    },
+    {
+      "where": "theory.robust.rows.4.mc",
+      "p_hat": 0.0487,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -0.8435513898799668,
+      "n": 20000,
+      "pvalue": 0.40804375212515037
+    },
+    {
+      "where": "theory.robust.rows.4.mc_left",
+      "p_hat": 0.0238,
+      "p_true": 0.025,
+      "covered": true,
+      "z": -1.0869859527788115,
+      "n": 20000,
+      "pvalue": 0.28712906850399933
+    },
+    {
+      "where": "theory.robust.rows.5.mc",
+      "p_hat": 0.051,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 0.6488856845230462,
+      "n": 20000,
+      "pvalue": 0.5163842068437567
+    },
+    {
+      "where": "theory.robust.rows.5.mc_left",
+      "p_hat": 0.0247,
+      "p_true": 0.025,
+      "covered": true,
+      "z": -0.2717464881947045,
+      "n": 20000,
+      "pvalue": 0.803296200656787
+    },
+    {
+      "where": "theory.behrens_fisher.mc.0.pooled_mc",
+      "p_hat": 0.29185,
+      "p_true": 0.2936533401371799,
+      "covered": true,
+      "z": -0.5599718898787446,
+      "n": 20000,
+      "pvalue": 0.5815163361294382
+    },
+    {
+      "where": "theory.behrens_fisher.mc.0.welch_mc",
+      "p_hat": 0.049,
+      "p_true": 0.05039418700944038,
+      "covered": true,
+      "z": -0.9013098675681072,
+      "n": 20000,
+      "pvalue": 0.37406598559446913
+    },
+    {
+      "where": "theory.behrens_fisher.mc.1.pooled_mc",
+      "p_hat": 0.00065,
+      "p_true": 0.0007453633175419801,
+      "covered": true,
+      "z": -0.4941675858307037,
+      "n": 20000,
+      "pvalue": 0.7944778257535512
+    },
+    {
+      "where": "theory.behrens_fisher.mc.1.welch_mc",
+      "p_hat": 0.05275,
+      "p_true": 0.04975400922777093,
+      "covered": true,
+      "z": 1.9486031715207484,
+      "n": 20000,
+      "pvalue": 0.05297068594599863
+    },
+    {
+      "where": "theory.behrens_fisher.mc.2.pooled_mc",
+      "p_hat": 0.30605,
+      "p_true": 0.31114517212146864,
+      "covered": true,
+      "z": -1.5564259777912326,
+      "n": 20000,
+      "pvalue": 0.12107532863564133
+    },
+    {
+      "where": "theory.behrens_fisher.mc.2.welch_mc",
+      "p_hat": 0.0511,
+      "p_true": 0.05263236947398889,
+      "covered": true,
+      "z": -0.9704937833907293,
+      "n": 20000,
+      "pvalue": 0.3420853436757869
+    },
+    {
+      "where": "theory.behrens_fisher.mc.3.pooled_mc",
+      "p_hat": 0.06155,
+      "p_true": 0.06109986139422386,
+      "covered": true,
+      "z": 0.2657855985178859,
+      "n": 20000,
+      "pvalue": 0.7904569926503343
+    },
+    {
+      "where": "theory.behrens_fisher.mc.3.welch_mc",
+      "p_hat": 0.05145,
+      "p_true": 0.050832510067198224,
+      "covered": true,
+      "z": 0.39755999302411554,
+      "n": 20000,
+      "pvalue": 0.687380812399368
+    },
+    {
+      "where": "theory.paired.rows.0.paired_size_mc",
+      "p_hat": 0.0482,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -1.1679942321414922,
+      "n": 20000,
+      "pvalue": 0.2493887194600109
+    },
+    {
+      "where": "theory.paired.rows.1.paired_size_mc",
+      "p_hat": 0.04825,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -1.1355499479153388,
+      "n": 20000,
+      "pvalue": 0.26297607043819327
+    },
+    {
+      "where": "theory.paired.rows.2.paired_size_mc",
+      "p_hat": 0.05415,
+      "p_true": 0.05,
+      "covered": false,
+      "z": 2.692875590770654,
+      "n": 20000,
+      "pvalue": 0.007793357311735554
+    },
+    {
+      "where": "theory.paired.rows.3.paired_size_mc",
+      "p_hat": 0.0514,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 0.9084399583322692,
+      "n": 20000,
+      "pvalue": 0.3636150111973303
+    },
+    {
+      "where": "theory.paired.rows.4.paired_size_mc",
+      "p_hat": 0.05045,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 0.2919985580353719,
+      "n": 20000,
+      "pvalue": 0.7702729505775165
+    },
+    {
+      "where": "theory.gof.mc.reject",
+      "p_hat": 0.04815,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -1.2004385163676456,
+      "n": 20000,
+      "pvalue": 0.2362997179199921
+    },
+    {
+      "where": "theory.variance.rows.0.mc",
+      "p_hat": 0.0481,
+      "p_true": 0.05,
+      "covered": true,
+      "z": -1.232882800593799,
+      "n": 20000,
+      "pvalue": 0.22370406704410856
+    },
+    {
+      "where": "theory.variance.rows.1.mc",
+      "p_hat": 0.0511,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 0.7137742529753531,
+      "n": 20000,
+      "pvalue": 0.4753373629454069
+    },
+    {
+      "where": "theory.variance.rows.2.mc",
+      "p_hat": 0.0506,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 0.3893314107138277,
+      "n": 20000,
+      "pvalue": 0.697011842823716
+    },
+    {
+      "where": "theory.variance.rows.3.mc",
+      "p_hat": 0.0539,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 1.789442724190382,
+      "n": 10000,
+      "pvalue": 0.07724266139672997
+    },
+    {
+      "where": "theory.variance.f_bf.0.f_mc",
+      "p_hat": 0.05085,
+      "p_true": 0.05,
+      "covered": true,
+      "z": 0.5515528318445904,
+      "n": 20000,
+      "pvalue": 0.5812294529600637
+    },
+    {
+      "where": "theory.power.rows.0.mc",
+      "p_hat": 0.0849,
+      "p_true": 0.08239191855512276,
+      "covered": true,
+      "z": 1.2899881185707571,
+      "n": 20000,
+      "pvalue": 0.19848199370963893
+    },
+    {
+      "where": "theory.power.rows.1.mc",
+      "p_hat": 0.115,
+      "p_true": 0.11401368834340764,
+      "covered": true,
+      "z": 0.4388712785946725,
+      "n": 20000,
+      "pvalue": 0.6563536627993477
+    },
+    {
+      "where": "theory.power.rows.2.mc",
+      "p_hat": 0.1883,
+      "p_true": 0.19064768870527302,
+      "covered": true,
+      "z": -0.845222268316366,
+      "n": 20000,
+      "pvalue": 0.40256359801931996
+    },
+    {
+      "where": "theory.power.rows.4.mc",
+      "p_hat": 0.40825,
+      "p_true": 0.4065504671934358,
+      "covered": true,
+      "z": 0.4893227657227178,
+      "n": 20000,
+      "pvalue": 0.6245253075156652
+    },
+    {
+      "where": "theory.power.rows.5.mc",
+      "p_hat": 0.72185,
+      "p_true": 0.7215267827374328,
+      "covered": true,
+      "z": 0.10197450389418133,
+      "n": 20000,
+      "pvalue": 0.9245938532891286
+    },
+    {
+      "where": "theory.power.rows.6.mc",
+      "p_hat": 0.9638,
+      "p_true": 0.963902288354221,
+      "covered": true,
+      "z": -0.07755054379882836,
+      "n": 20000,
+      "pvalue": 0.9245035138721664
+    },
+    {
+      "where": "theory.power.rows.8.mc",
+      "p_hat": 0.89135,
+      "p_true": 0.8882089729771558,
+      "covered": true,
+      "z": 1.409696493347574,
+      "n": 20000,
+      "pvalue": 0.1607595198344976
+    },
+    {
+      "where": "theory.power.rows.9.mc",
+      "p_hat": 0.99675,
+      "p_true": 0.9969111764358729,
+      "covered": true,
+      "z": -0.4107634211858686,
+      "n": 20000,
+      "pvalue": 0.6554120988421023
+    },
+    {
+      "where": "theory.power.rows.10.mc",
+      "p_hat": 1.0,
+      "p_true": 0.9999995381336834,
+      "covered": true,
+      "z": 0.09611103266090602,
+      "n": 20000,
+      "pvalue": 1.0
+    }
+  ],
+  "_env": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "platform": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39",
+    "seed": 20261210
+  }
+}
